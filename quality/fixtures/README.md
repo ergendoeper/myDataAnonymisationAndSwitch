@@ -152,6 +152,20 @@ def test_anonymization(doc):
         assert pii_value not in anonymized
 ```
 
+### Generate Printable PDFs
+
+Install the development dependencies and generate one PDF per German, French,
+Italian, and English fixture:
+
+```bash
+pip install -r requirements-dev.txt
+python -m quality.fixtures.generate_pdfs
+```
+
+By default, PDFs are written to `quality/fixtures/generated_pdfs/<language>/`.
+Use `--output-dir PATH` to choose another location. A Unicode font (DejaVu Sans,
+FreeSans, or Arial) must be installed so accented characters render correctly.
+
 ## Adding New Fixtures
 
 1. **Add data to `dictionaries.py`** if new PII pools are needed
