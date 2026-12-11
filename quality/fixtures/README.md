@@ -182,6 +182,35 @@ Excel workbook with merged cells, wrapped text, a hidden column, filters, and
 formulas. The image-only PDFs intentionally have no selectable text layer.
 All names and identifiers in these fixtures are fictional.
 
+### Email-Triage Examples
+
+The `email_triage/` directory contains 26 distinct RFC 5322 `.eml` messages
+for each of German (`de`), French (`fr`), Italian (`it`), and English (`en`).
+The messages cover common ALK/SECO requests such as benefit payments,
+appointments, missing documents, appeals, and employment updates. All sender
+addresses use reserved example domains and the content is fictional.
+
+Regenerate the files with:
+
+```bash
+python -m quality.fixtures.generate_email_triage
+```
+
+Use `--output-dir PATH` to write the language folders elsewhere.
+
+Generate 26 additional messages in 35 more languages, including Chinese,
+Arabic, Hebrew, Persian, Urdu, and several South and East Asian languages:
+
+```bash
+python -m quality.fixtures.generate_extended_email_triage
+```
+
+These are written into the same `email_triage/` tree. Their filenames use
+generated topic and classification codes (for example, `mail_T08_C3_….eml`);
+`email_triage/manifest.csv` maps each code to its topic and classification.
+The classification describes the sensitivity level of the sample message.
+All messages use fictional content and reserved example domains.
+
 ## Adding New Fixtures
 
 1. **Add data to `dictionaries.py`** if new PII pools are needed

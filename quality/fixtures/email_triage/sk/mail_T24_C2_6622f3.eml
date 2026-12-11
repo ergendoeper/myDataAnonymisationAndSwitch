@@ -1,0 +1,15 @@
+From: triage@sk.example
+To: inbox@sk.example
+Date: Wed, 25 Jun 2025 09:00:00 +0000
+Message-ID: <sk-triage-024@fixtures.example>
+Subject: Odmietnutie =?utf-8?q?=C5=BEiadosti_o_pr=C3=A1cu?=
+X-Fixture-Language: sk
+X-Triage-Topic-Code: T24
+X-Triage-Classification-Code: C2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+RG9icsO9IGRlxYgsIG1vamEgb3TDoXprYSBzYSB0w71rYSBtw7RqaG8gb3NvYm7DqWhvIHNwaXN1
+IGEgdMOpbXkg4oCeT2RtaWV0bnV0aWUgxb5pYWRvc3RpIG8gcHLDoWN14oCcLiBaYW9iY2jDoWR6
+YWp0ZSBzIMWIb3UgZMO0dmVybmUgYSBvem7DoW10ZSBtaSBwb3RyZWJuw6kgZG9rdW1lbnR5Lgo=

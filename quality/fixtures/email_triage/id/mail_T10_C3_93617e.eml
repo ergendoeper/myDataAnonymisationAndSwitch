@@ -1,0 +1,14 @@
+From: triage@id.example
+To: inbox@id.example
+Date: Wed, 11 Jun 2025 09:00:00 +0000
+Message-ID: <id-triage-010@fixtures.example>
+Subject: Informasi rekening bank
+X-Fixture-Language: id
+X-Triage-Topic-Code: T10
+X-Triage-Classification-Code: C3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Halo, pesan tentang =C2=ABInformasi rekening bank=C2=BB ini berisi informasi =
+yang sangat sensitif. Batasi akses hanya kepada tim kasus yang berwenang.

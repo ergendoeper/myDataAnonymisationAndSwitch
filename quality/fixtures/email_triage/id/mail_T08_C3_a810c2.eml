@@ -1,0 +1,14 @@
+From: triage@id.example
+To: inbox@id.example
+Date: Mon, 09 Jun 2025 09:00:00 +0000
+Message-ID: <id-triage-008@fixtures.example>
+Subject: Surat keterangan medis
+X-Fixture-Language: id
+X-Triage-Topic-Code: T08
+X-Triage-Classification-Code: C3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Halo, pesan tentang =C2=ABSurat keterangan medis=C2=BB ini berisi informasi y=
+ang sangat sensitif. Batasi akses hanya kepada tim kasus yang berwenang.

@@ -1,0 +1,15 @@
+From: triage@ro.example
+To: inbox@ro.example
+Date: Thu, 12 Jun 2025 09:00:00 +0000
+Message-ID: <ro-triage-011@fixtures.example>
+Subject: Venit intermediar
+X-Fixture-Language: ro
+X-Triage-Topic-Code: T11
+X-Triage-Classification-Code: C2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+QnVuxIMgeml1YSwgw65udHJlYmFyZWEgbWVhIHByaXZlyJl0ZSBkb3NhcnVsIHBlcnNvbmFsIMiZ
+aSDigJ5WZW5pdCBpbnRlcm1lZGlhcuKAnS4gVsSDIHJvZyBzxIMgbyB0cmF0YcibaSBjb25maWRl
+bsibaWFsIMiZaSBzxIMtbWkgY29tdW5pY2HIm2kgZG9jdW1lbnRlbGUgbmVjZXNhcmUuCg==

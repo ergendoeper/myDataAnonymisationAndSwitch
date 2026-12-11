@@ -1,0 +1,14 @@
+From: triage@es.example
+To: inbox@es.example
+Date: Wed, 11 Jun 2025 09:00:00 +0000
+Message-ID: <es-triage-010@fixtures.example>
+Subject: Datos bancarios
+X-Fixture-Language: es
+X-Triage-Topic-Code: T10
+X-Triage-Classification-Code: C3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hola, este mensaje sobre =C2=ABDatos bancarios=C2=BB contiene informaci=C3=B3=
+n muy sensible. Limiten el acceso al equipo autorizado para el expediente.

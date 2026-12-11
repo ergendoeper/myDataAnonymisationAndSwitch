@@ -1,0 +1,15 @@
+From: triage@tr.example
+To: inbox@tr.example
+Date: Wed, 11 Jun 2025 09:00:00 +0000
+Message-ID: <tr-triage-010@fixtures.example>
+Subject: Banka bilgileri
+X-Fixture-Language: tr
+X-Triage-Topic-Code: T10
+X-Triage-Classification-Code: C3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Merhaba, =C2=ABBanka bilgileri=C2=BB hakk=C4=B1ndaki bu ileti =C3=A7ok hassas=
+ bilgiler i=C3=A7eriyor. Eri=C5=9Fimi yaln=C4=B1zca yetkili dosya ekibiyle s=
+=C4=B1n=C4=B1rlay=C4=B1n.

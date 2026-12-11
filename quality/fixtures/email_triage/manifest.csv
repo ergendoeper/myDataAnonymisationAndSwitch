@@ -1,0 +1,911 @@
+file,language_code,language,topic_code,topic,subject,classification_code,classification
+es/mail_T01_C0_96356c.eml,es,Español,T01,Registration status,Estado de inscripción,C0,PUBLIC
+es/mail_T02_C2_cd6245.eml,es,Español,T02,Employer certificate,Certificado del empleador,C2,CONFIDENTIAL
+es/mail_T03_C2_600c2b.eml,es,Español,T03,Benefit payment,Pago de prestaciones,C2,CONFIDENTIAL
+es/mail_T04_C2_0e4553.eml,es,Español,T04,Benefit calculation,Cálculo de prestaciones,C2,CONFIDENTIAL
+es/mail_T05_C2_2c0c30.eml,es,Español,T05,Job-search activities,Búsqueda de empleo,C2,CONFIDENTIAL
+es/mail_T06_C2_c84819.eml,es,Español,T06,Counselling appointment,Cita de asesoramiento,C2,CONFIDENTIAL
+es/mail_T07_C2_4b2228.eml,es,Español,T07,Appeal against suspension,Recurso contra la suspensión,C2,CONFIDENTIAL
+es/mail_T08_C3_7df358.eml,es,Español,T08,Medical certificate,Certificado médico,C3,SECRET
+es/mail_T09_C2_dc3f7a.eml,es,Español,T09,Change of address,Cambio de domicilio,C2,CONFIDENTIAL
+es/mail_T10_C3_13d998.eml,es,Español,T10,Bank details,Datos bancarios,C3,SECRET
+es/mail_T11_C2_7d7e8b.eml,es,Español,T11,Interim earnings,Ingresos intermedios,C2,CONFIDENTIAL
+es/mail_T12_C1_5e4b06.eml,es,Español,T12,Short-time work,Trabajo a tiempo reducido,C1,INTERNAL
+es/mail_T13_C2_fbbc9b.eml,es,Español,T13,Missing documents,Documentos pendientes,C2,CONFIDENTIAL
+es/mail_T14_C1_462761.eml,es,Español,T14,Portal access,Acceso al portal,C1,INTERNAL
+es/mail_T15_C2_9ff9cf.eml,es,Español,T15,Absence abroad,Ausencia en el extranjero,C2,CONFIDENTIAL
+es/mail_T16_C0_743e08.eml,es,Español,T16,Training course,Curso de formación,C0,PUBLIC
+es/mail_T17_C2_c66f5b.eml,es,Español,T17,Job interview,Entrevista de trabajo,C2,CONFIDENTIAL
+es/mail_T18_C2_4e8ef0.eml,es,Español,T18,Insolvency compensation,Indemnización por insolvencia,C2,CONFIDENTIAL
+es/mail_T19_C2_37422b.eml,es,Español,T19,Tax certificate,Certificado fiscal,C2,CONFIDENTIAL
+es/mail_T20_C2_5663fe.eml,es,Español,T20,Duplicate payment,Pago duplicado,C2,CONFIDENTIAL
+es/mail_T21_C2_8413ab.eml,es,Español,T21,New employment,Nuevo empleo,C2,CONFIDENTIAL
+es/mail_T22_C2_b191cc.eml,es,Español,T22,Childcare arrangements,Cuidado infantil,C2,CONFIDENTIAL
+es/mail_T23_C2_5d6ea2.eml,es,Español,T23,Deadline extension,Prórroga del plazo,C2,CONFIDENTIAL
+es/mail_T24_C2_1a6fc4.eml,es,Español,T24,Job application rejection,Rechazo de candidatura,C2,CONFIDENTIAL
+es/mail_T25_C2_397a67.eml,es,Español,T25,Self-employment,Actividad independiente,C2,CONFIDENTIAL
+es/mail_T26_C1_0b9ed7.eml,es,Español,T26,Attachment receipt,Confirmación de archivos adjuntos,C1,INTERNAL
+pt/mail_T01_C0_83d52f.eml,pt,Português,T01,Registration status,Estado da inscrição,C0,PUBLIC
+pt/mail_T02_C2_31a14e.eml,pt,Português,T02,Employer certificate,Certificado do empregador,C2,CONFIDENTIAL
+pt/mail_T03_C2_9a44de.eml,pt,Português,T03,Benefit payment,Pagamento de prestações,C2,CONFIDENTIAL
+pt/mail_T04_C2_b7bffb.eml,pt,Português,T04,Benefit calculation,Cálculo das prestações,C2,CONFIDENTIAL
+pt/mail_T05_C2_89fb67.eml,pt,Português,T05,Job-search activities,Procura de emprego,C2,CONFIDENTIAL
+pt/mail_T06_C2_73ab40.eml,pt,Português,T06,Counselling appointment,Marcação de aconselhamento,C2,CONFIDENTIAL
+pt/mail_T07_C2_8c759e.eml,pt,Português,T07,Appeal against suspension,Recurso contra suspensão,C2,CONFIDENTIAL
+pt/mail_T08_C3_f357ad.eml,pt,Português,T08,Medical certificate,Certificado médico,C3,SECRET
+pt/mail_T09_C2_af15da.eml,pt,Português,T09,Change of address,Alteração de morada,C2,CONFIDENTIAL
+pt/mail_T10_C3_d095c9.eml,pt,Português,T10,Bank details,Dados bancários,C3,SECRET
+pt/mail_T11_C2_625a9c.eml,pt,Português,T11,Interim earnings,Rendimentos intercalares,C2,CONFIDENTIAL
+pt/mail_T12_C1_3a8cd4.eml,pt,Português,T12,Short-time work,Trabalho a tempo reduzido,C1,INTERNAL
+pt/mail_T13_C2_d4d95e.eml,pt,Português,T13,Missing documents,Documentos em falta,C2,CONFIDENTIAL
+pt/mail_T14_C1_606619.eml,pt,Português,T14,Portal access,Acesso ao portal,C1,INTERNAL
+pt/mail_T15_C2_20ee91.eml,pt,Português,T15,Absence abroad,Ausência no estrangeiro,C2,CONFIDENTIAL
+pt/mail_T16_C0_20f0ce.eml,pt,Português,T16,Training course,Curso de formação,C0,PUBLIC
+pt/mail_T17_C2_e2e2a6.eml,pt,Português,T17,Job interview,Entrevista de emprego,C2,CONFIDENTIAL
+pt/mail_T18_C2_a99a9f.eml,pt,Português,T18,Insolvency compensation,Indemnização por insolvência,C2,CONFIDENTIAL
+pt/mail_T19_C2_ebe840.eml,pt,Português,T19,Tax certificate,Certificado fiscal,C2,CONFIDENTIAL
+pt/mail_T20_C2_85d9fc.eml,pt,Português,T20,Duplicate payment,Pagamento duplicado,C2,CONFIDENTIAL
+pt/mail_T21_C2_155468.eml,pt,Português,T21,New employment,Novo emprego,C2,CONFIDENTIAL
+pt/mail_T22_C2_e70726.eml,pt,Português,T22,Childcare arrangements,Cuidados infantis,C2,CONFIDENTIAL
+pt/mail_T23_C2_7f099a.eml,pt,Português,T23,Deadline extension,Prorrogação do prazo,C2,CONFIDENTIAL
+pt/mail_T24_C2_d01fbc.eml,pt,Português,T24,Job application rejection,Rejeição de candidatura,C2,CONFIDENTIAL
+pt/mail_T25_C2_184b9d.eml,pt,Português,T25,Self-employment,Atividade independente,C2,CONFIDENTIAL
+pt/mail_T26_C1_5a07b2.eml,pt,Português,T26,Attachment receipt,Confirmação dos anexos,C1,INTERNAL
+nl/mail_T01_C0_320f4f.eml,nl,Nederlands,T01,Registration status,Status van inschrijving,C0,PUBLIC
+nl/mail_T02_C2_73620b.eml,nl,Nederlands,T02,Employer certificate,Werkgeversverklaring,C2,CONFIDENTIAL
+nl/mail_T03_C2_6062f6.eml,nl,Nederlands,T03,Benefit payment,Uitbetaling van uitkering,C2,CONFIDENTIAL
+nl/mail_T04_C2_a243a5.eml,nl,Nederlands,T04,Benefit calculation,Berekening van uitkering,C2,CONFIDENTIAL
+nl/mail_T05_C2_d3b437.eml,nl,Nederlands,T05,Job-search activities,Sollicitatieactiviteiten,C2,CONFIDENTIAL
+nl/mail_T06_C2_efffae.eml,nl,Nederlands,T06,Counselling appointment,Adviesafspraak,C2,CONFIDENTIAL
+nl/mail_T07_C2_6b3b2d.eml,nl,Nederlands,T07,Appeal against suspension,Bezwaar tegen schorsing,C2,CONFIDENTIAL
+nl/mail_T08_C3_8ec00b.eml,nl,Nederlands,T08,Medical certificate,Medische verklaring,C3,SECRET
+nl/mail_T09_C2_fca40a.eml,nl,Nederlands,T09,Change of address,Adreswijziging,C2,CONFIDENTIAL
+nl/mail_T10_C3_478d33.eml,nl,Nederlands,T10,Bank details,Bankgegevens,C3,SECRET
+nl/mail_T11_C2_088676.eml,nl,Nederlands,T11,Interim earnings,Tusseninkomsten,C2,CONFIDENTIAL
+nl/mail_T12_C1_051608.eml,nl,Nederlands,T12,Short-time work,Tijdelijke werktijdverkorting,C1,INTERNAL
+nl/mail_T13_C2_c74fec.eml,nl,Nederlands,T13,Missing documents,Ontbrekende documenten,C2,CONFIDENTIAL
+nl/mail_T14_C1_6c911b.eml,nl,Nederlands,T14,Portal access,Toegang tot portaal,C1,INTERNAL
+nl/mail_T15_C2_cfa175.eml,nl,Nederlands,T15,Absence abroad,Afwezigheid in het buitenland,C2,CONFIDENTIAL
+nl/mail_T16_C0_064a46.eml,nl,Nederlands,T16,Training course,Opleidingscursus,C0,PUBLIC
+nl/mail_T17_C2_94d075.eml,nl,Nederlands,T17,Job interview,Sollicitatiegesprek,C2,CONFIDENTIAL
+nl/mail_T18_C2_453247.eml,nl,Nederlands,T18,Insolvency compensation,Insolventievergoeding,C2,CONFIDENTIAL
+nl/mail_T19_C2_8806cc.eml,nl,Nederlands,T19,Tax certificate,Belastingverklaring,C2,CONFIDENTIAL
+nl/mail_T20_C2_913d47.eml,nl,Nederlands,T20,Duplicate payment,Dubbele betaling,C2,CONFIDENTIAL
+nl/mail_T21_C2_63440b.eml,nl,Nederlands,T21,New employment,Nieuwe baan,C2,CONFIDENTIAL
+nl/mail_T22_C2_43c639.eml,nl,Nederlands,T22,Childcare arrangements,Kinderopvang,C2,CONFIDENTIAL
+nl/mail_T23_C2_eab797.eml,nl,Nederlands,T23,Deadline extension,Verlenging van termijn,C2,CONFIDENTIAL
+nl/mail_T24_C2_175755.eml,nl,Nederlands,T24,Job application rejection,Afwijzing van sollicitatie,C2,CONFIDENTIAL
+nl/mail_T25_C2_1f1db5.eml,nl,Nederlands,T25,Self-employment,Zelfstandige activiteit,C2,CONFIDENTIAL
+nl/mail_T26_C1_54ebbd.eml,nl,Nederlands,T26,Attachment receipt,Bevestiging van bijlagen,C1,INTERNAL
+sv/mail_T01_C0_163d53.eml,sv,Svenska,T01,Registration status,Status för registrering,C0,PUBLIC
+sv/mail_T02_C2_2ba022.eml,sv,Svenska,T02,Employer certificate,Arbetsgivarintyg,C2,CONFIDENTIAL
+sv/mail_T03_C2_9a77c2.eml,sv,Svenska,T03,Benefit payment,Utbetalning av ersättning,C2,CONFIDENTIAL
+sv/mail_T04_C2_90dad8.eml,sv,Svenska,T04,Benefit calculation,Beräkning av ersättning,C2,CONFIDENTIAL
+sv/mail_T05_C2_37292f.eml,sv,Svenska,T05,Job-search activities,Arbetssökandeaktiviteter,C2,CONFIDENTIAL
+sv/mail_T06_C2_61390b.eml,sv,Svenska,T06,Counselling appointment,Rådgivningsmöte,C2,CONFIDENTIAL
+sv/mail_T07_C2_37b000.eml,sv,Svenska,T07,Appeal against suspension,Överklagande av avstängning,C2,CONFIDENTIAL
+sv/mail_T08_C3_8a112a.eml,sv,Svenska,T08,Medical certificate,Läkarintyg,C3,SECRET
+sv/mail_T09_C2_f96eab.eml,sv,Svenska,T09,Change of address,Adressändring,C2,CONFIDENTIAL
+sv/mail_T10_C3_b15d3a.eml,sv,Svenska,T10,Bank details,Bankuppgifter,C3,SECRET
+sv/mail_T11_C2_b60889.eml,sv,Svenska,T11,Interim earnings,Mellaninkomster,C2,CONFIDENTIAL
+sv/mail_T12_C1_6e3ecc.eml,sv,Svenska,T12,Short-time work,Korttidsarbete,C1,INTERNAL
+sv/mail_T13_C2_bcb728.eml,sv,Svenska,T13,Missing documents,Saknade dokument,C2,CONFIDENTIAL
+sv/mail_T14_C1_d8bbe8.eml,sv,Svenska,T14,Portal access,Portalåtkomst,C1,INTERNAL
+sv/mail_T15_C2_87ff76.eml,sv,Svenska,T15,Absence abroad,Frånvaro utomlands,C2,CONFIDENTIAL
+sv/mail_T16_C0_707cff.eml,sv,Svenska,T16,Training course,Utbildningskurs,C0,PUBLIC
+sv/mail_T17_C2_ccb73c.eml,sv,Svenska,T17,Job interview,Anställningsintervju,C2,CONFIDENTIAL
+sv/mail_T18_C2_9ae388.eml,sv,Svenska,T18,Insolvency compensation,Insolvensersättning,C2,CONFIDENTIAL
+sv/mail_T19_C2_d6bfcf.eml,sv,Svenska,T19,Tax certificate,Skatteintyg,C2,CONFIDENTIAL
+sv/mail_T20_C2_772f1f.eml,sv,Svenska,T20,Duplicate payment,Dubbel utbetalning,C2,CONFIDENTIAL
+sv/mail_T21_C2_6df295.eml,sv,Svenska,T21,New employment,Nytt arbete,C2,CONFIDENTIAL
+sv/mail_T22_C2_1a33e3.eml,sv,Svenska,T22,Childcare arrangements,Barnomsorg,C2,CONFIDENTIAL
+sv/mail_T23_C2_864f15.eml,sv,Svenska,T23,Deadline extension,Förlängd tidsfrist,C2,CONFIDENTIAL
+sv/mail_T24_C2_f9d92b.eml,sv,Svenska,T24,Job application rejection,Avslag på jobbansökan,C2,CONFIDENTIAL
+sv/mail_T25_C2_b30838.eml,sv,Svenska,T25,Self-employment,Egen verksamhet,C2,CONFIDENTIAL
+sv/mail_T26_C1_5da895.eml,sv,Svenska,T26,Attachment receipt,Bekräftelse på bilagor,C1,INTERNAL
+no/mail_T01_C0_d1555a.eml,no,Norsk bokmål,T01,Registration status,Status for registrering,C0,PUBLIC
+no/mail_T02_C2_86ef5e.eml,no,Norsk bokmål,T02,Employer certificate,Arbeidsgiverattest,C2,CONFIDENTIAL
+no/mail_T03_C2_904f41.eml,no,Norsk bokmål,T03,Benefit payment,Utbetaling av ytelse,C2,CONFIDENTIAL
+no/mail_T04_C2_8412ec.eml,no,Norsk bokmål,T04,Benefit calculation,Beregning av ytelse,C2,CONFIDENTIAL
+no/mail_T05_C2_ec13c6.eml,no,Norsk bokmål,T05,Job-search activities,Jobbsøkeraktiviteter,C2,CONFIDENTIAL
+no/mail_T06_C2_3e6363.eml,no,Norsk bokmål,T06,Counselling appointment,Veiledningsmøte,C2,CONFIDENTIAL
+no/mail_T07_C2_c6a40e.eml,no,Norsk bokmål,T07,Appeal against suspension,Klage på suspensjon,C2,CONFIDENTIAL
+no/mail_T08_C3_6677fb.eml,no,Norsk bokmål,T08,Medical certificate,Legeerklæring,C3,SECRET
+no/mail_T09_C2_48418a.eml,no,Norsk bokmål,T09,Change of address,Adresseendring,C2,CONFIDENTIAL
+no/mail_T10_C3_1441d3.eml,no,Norsk bokmål,T10,Bank details,Bankopplysninger,C3,SECRET
+no/mail_T11_C2_c71fdb.eml,no,Norsk bokmål,T11,Interim earnings,Mellominntekt,C2,CONFIDENTIAL
+no/mail_T12_C1_f12899.eml,no,Norsk bokmål,T12,Short-time work,Korttidsarbeid,C1,INTERNAL
+no/mail_T13_C2_219650.eml,no,Norsk bokmål,T13,Missing documents,Manglende dokumenter,C2,CONFIDENTIAL
+no/mail_T14_C1_ae7ecf.eml,no,Norsk bokmål,T14,Portal access,Tilgang til portal,C1,INTERNAL
+no/mail_T15_C2_2b0f78.eml,no,Norsk bokmål,T15,Absence abroad,Fravær i utlandet,C2,CONFIDENTIAL
+no/mail_T16_C0_2ebd1f.eml,no,Norsk bokmål,T16,Training course,Opplæringskurs,C0,PUBLIC
+no/mail_T17_C2_e4ae8f.eml,no,Norsk bokmål,T17,Job interview,Jobbintervju,C2,CONFIDENTIAL
+no/mail_T18_C2_f2dc6e.eml,no,Norsk bokmål,T18,Insolvency compensation,Insolvenskompensasjon,C2,CONFIDENTIAL
+no/mail_T19_C2_b064e6.eml,no,Norsk bokmål,T19,Tax certificate,Skatteattest,C2,CONFIDENTIAL
+no/mail_T20_C2_496ef6.eml,no,Norsk bokmål,T20,Duplicate payment,Dobbeltutbetaling,C2,CONFIDENTIAL
+no/mail_T21_C2_1efb57.eml,no,Norsk bokmål,T21,New employment,Ny jobb,C2,CONFIDENTIAL
+no/mail_T22_C2_f440fc.eml,no,Norsk bokmål,T22,Childcare arrangements,Barnepass,C2,CONFIDENTIAL
+no/mail_T23_C2_9f13a6.eml,no,Norsk bokmål,T23,Deadline extension,Forlengelse av frist,C2,CONFIDENTIAL
+no/mail_T24_C2_9b6bdc.eml,no,Norsk bokmål,T24,Job application rejection,Avslag på jobbsøknad,C2,CONFIDENTIAL
+no/mail_T25_C2_46d13a.eml,no,Norsk bokmål,T25,Self-employment,Selvstendig virksomhet,C2,CONFIDENTIAL
+no/mail_T26_C1_e363f7.eml,no,Norsk bokmål,T26,Attachment receipt,Bekreftelse på vedlegg,C1,INTERNAL
+da/mail_T01_C0_ea3f23.eml,da,Dansk,T01,Registration status,Status for tilmelding,C0,PUBLIC
+da/mail_T02_C2_998f8d.eml,da,Dansk,T02,Employer certificate,Arbejdsgivererklæring,C2,CONFIDENTIAL
+da/mail_T03_C2_1ce14a.eml,da,Dansk,T03,Benefit payment,Udbetaling af ydelse,C2,CONFIDENTIAL
+da/mail_T04_C2_5290ee.eml,da,Dansk,T04,Benefit calculation,Beregning af ydelse,C2,CONFIDENTIAL
+da/mail_T05_C2_ec1127.eml,da,Dansk,T05,Job-search activities,Jobsøgningsaktiviteter,C2,CONFIDENTIAL
+da/mail_T06_C2_4f5871.eml,da,Dansk,T06,Counselling appointment,Vejledningsmøde,C2,CONFIDENTIAL
+da/mail_T07_C2_bfb84f.eml,da,Dansk,T07,Appeal against suspension,Klage over suspension,C2,CONFIDENTIAL
+da/mail_T08_C3_5c941b.eml,da,Dansk,T08,Medical certificate,Lægeerklæring,C3,SECRET
+da/mail_T09_C2_fa3469.eml,da,Dansk,T09,Change of address,Adresseændring,C2,CONFIDENTIAL
+da/mail_T10_C3_7b7d45.eml,da,Dansk,T10,Bank details,Bankoplysninger,C3,SECRET
+da/mail_T11_C2_716461.eml,da,Dansk,T11,Interim earnings,Mellemindtægt,C2,CONFIDENTIAL
+da/mail_T12_C1_ee22c8.eml,da,Dansk,T12,Short-time work,Arbejdsfordeling,C1,INTERNAL
+da/mail_T13_C2_312ebf.eml,da,Dansk,T13,Missing documents,Manglende dokumenter,C2,CONFIDENTIAL
+da/mail_T14_C1_036776.eml,da,Dansk,T14,Portal access,Adgang til portal,C1,INTERNAL
+da/mail_T15_C2_b4fbc0.eml,da,Dansk,T15,Absence abroad,Fravær i udlandet,C2,CONFIDENTIAL
+da/mail_T16_C0_81b4de.eml,da,Dansk,T16,Training course,Uddannelseskursus,C0,PUBLIC
+da/mail_T17_C2_5ad5c8.eml,da,Dansk,T17,Job interview,Jobsamtale,C2,CONFIDENTIAL
+da/mail_T18_C2_a8aa5b.eml,da,Dansk,T18,Insolvency compensation,Insolvensgodtgørelse,C2,CONFIDENTIAL
+da/mail_T19_C2_3fb485.eml,da,Dansk,T19,Tax certificate,Skatteattest,C2,CONFIDENTIAL
+da/mail_T20_C2_36a26c.eml,da,Dansk,T20,Duplicate payment,Dobbeltbetaling,C2,CONFIDENTIAL
+da/mail_T21_C2_d33aa6.eml,da,Dansk,T21,New employment,Nyt arbejde,C2,CONFIDENTIAL
+da/mail_T22_C2_f69fd3.eml,da,Dansk,T22,Childcare arrangements,Børnepasning,C2,CONFIDENTIAL
+da/mail_T23_C2_8f333d.eml,da,Dansk,T23,Deadline extension,Fristforlængelse,C2,CONFIDENTIAL
+da/mail_T24_C2_a5e686.eml,da,Dansk,T24,Job application rejection,Afslag på jobansøgning,C2,CONFIDENTIAL
+da/mail_T25_C2_4c331f.eml,da,Dansk,T25,Self-employment,Selvstændig aktivitet,C2,CONFIDENTIAL
+da/mail_T26_C1_d5ba7f.eml,da,Dansk,T26,Attachment receipt,Bekræftelse på vedhæftninger,C1,INTERNAL
+fi/mail_T01_C0_d6569c.eml,fi,Suomi,T01,Registration status,Rekisteröinnin tila,C0,PUBLIC
+fi/mail_T02_C2_ef0ca0.eml,fi,Suomi,T02,Employer certificate,Työnantajan todistus,C2,CONFIDENTIAL
+fi/mail_T03_C2_47b57c.eml,fi,Suomi,T03,Benefit payment,Etuuden maksu,C2,CONFIDENTIAL
+fi/mail_T04_C2_3249df.eml,fi,Suomi,T04,Benefit calculation,Etuuden laskenta,C2,CONFIDENTIAL
+fi/mail_T05_C2_a5514c.eml,fi,Suomi,T05,Job-search activities,Työnhaun toimet,C2,CONFIDENTIAL
+fi/mail_T06_C2_51c4c7.eml,fi,Suomi,T06,Counselling appointment,Neuvonta-aika,C2,CONFIDENTIAL
+fi/mail_T07_C2_2670e8.eml,fi,Suomi,T07,Appeal against suspension,Valitus keskeytyksestä,C2,CONFIDENTIAL
+fi/mail_T08_C3_8d4a04.eml,fi,Suomi,T08,Medical certificate,Lääkärintodistus,C3,SECRET
+fi/mail_T09_C2_70e0b9.eml,fi,Suomi,T09,Change of address,Osoitteenmuutos,C2,CONFIDENTIAL
+fi/mail_T10_C3_0a0346.eml,fi,Suomi,T10,Bank details,Pankkitiedot,C3,SECRET
+fi/mail_T11_C2_c0b33b.eml,fi,Suomi,T11,Interim earnings,Väliaikaiset ansiot,C2,CONFIDENTIAL
+fi/mail_T12_C1_069d5f.eml,fi,Suomi,T12,Short-time work,Lyhennetty työaika,C1,INTERNAL
+fi/mail_T13_C2_247d9f.eml,fi,Suomi,T13,Missing documents,Puuttuvat asiakirjat,C2,CONFIDENTIAL
+fi/mail_T14_C1_f96c21.eml,fi,Suomi,T14,Portal access,Portaalin käyttö,C1,INTERNAL
+fi/mail_T15_C2_0f0a61.eml,fi,Suomi,T15,Absence abroad,Poissaolo ulkomailla,C2,CONFIDENTIAL
+fi/mail_T16_C0_25b2bb.eml,fi,Suomi,T16,Training course,Koulutuskurssi,C0,PUBLIC
+fi/mail_T17_C2_f028e6.eml,fi,Suomi,T17,Job interview,Työhaastattelu,C2,CONFIDENTIAL
+fi/mail_T18_C2_970ddf.eml,fi,Suomi,T18,Insolvency compensation,Maksukyvyttömyyskorvaus,C2,CONFIDENTIAL
+fi/mail_T19_C2_570de7.eml,fi,Suomi,T19,Tax certificate,Verotodistus,C2,CONFIDENTIAL
+fi/mail_T20_C2_04b55e.eml,fi,Suomi,T20,Duplicate payment,Kaksinkertainen maksu,C2,CONFIDENTIAL
+fi/mail_T21_C2_8f4ec9.eml,fi,Suomi,T21,New employment,Uusi työpaikka,C2,CONFIDENTIAL
+fi/mail_T22_C2_9a12f6.eml,fi,Suomi,T22,Childcare arrangements,Lastenhoitojärjestelyt,C2,CONFIDENTIAL
+fi/mail_T23_C2_1a837a.eml,fi,Suomi,T23,Deadline extension,Määräajan pidennys,C2,CONFIDENTIAL
+fi/mail_T24_C2_2319d3.eml,fi,Suomi,T24,Job application rejection,Työhakemuksen hylkäys,C2,CONFIDENTIAL
+fi/mail_T25_C2_9ab541.eml,fi,Suomi,T25,Self-employment,Itsenäinen ammatinharjoittaminen,C2,CONFIDENTIAL
+fi/mail_T26_C1_2c689a.eml,fi,Suomi,T26,Attachment receipt,Liitteiden vastaanottovahvistus,C1,INTERNAL
+pl/mail_T01_C0_821d08.eml,pl,Polski,T01,Registration status,Status rejestracji,C0,PUBLIC
+pl/mail_T02_C2_a9ea86.eml,pl,Polski,T02,Employer certificate,Zaświadczenie od pracodawcy,C2,CONFIDENTIAL
+pl/mail_T03_C2_2fcf00.eml,pl,Polski,T03,Benefit payment,Wypłata świadczenia,C2,CONFIDENTIAL
+pl/mail_T04_C2_3c281e.eml,pl,Polski,T04,Benefit calculation,Obliczenie świadczenia,C2,CONFIDENTIAL
+pl/mail_T05_C2_44af93.eml,pl,Polski,T05,Job-search activities,Aktywność w poszukiwaniu pracy,C2,CONFIDENTIAL
+pl/mail_T06_C2_d5a112.eml,pl,Polski,T06,Counselling appointment,Spotkanie doradcze,C2,CONFIDENTIAL
+pl/mail_T07_C2_508595.eml,pl,Polski,T07,Appeal against suspension,Odwołanie od zawieszenia,C2,CONFIDENTIAL
+pl/mail_T08_C3_11defd.eml,pl,Polski,T08,Medical certificate,Zaświadczenie lekarskie,C3,SECRET
+pl/mail_T09_C2_167136.eml,pl,Polski,T09,Change of address,Zmiana adresu,C2,CONFIDENTIAL
+pl/mail_T10_C3_49d1cd.eml,pl,Polski,T10,Bank details,Dane bankowe,C3,SECRET
+pl/mail_T11_C2_c2793b.eml,pl,Polski,T11,Interim earnings,Dochód pośredni,C2,CONFIDENTIAL
+pl/mail_T12_C1_9d6ef7.eml,pl,Polski,T12,Short-time work,Praca w skróconym wymiarze,C1,INTERNAL
+pl/mail_T13_C2_14870a.eml,pl,Polski,T13,Missing documents,Brakujące dokumenty,C2,CONFIDENTIAL
+pl/mail_T14_C1_ef0927.eml,pl,Polski,T14,Portal access,Dostęp do portalu,C1,INTERNAL
+pl/mail_T15_C2_fe49a7.eml,pl,Polski,T15,Absence abroad,Nieobecność za granicą,C2,CONFIDENTIAL
+pl/mail_T16_C0_c84629.eml,pl,Polski,T16,Training course,Kurs szkoleniowy,C0,PUBLIC
+pl/mail_T17_C2_0312a1.eml,pl,Polski,T17,Job interview,Rozmowa kwalifikacyjna,C2,CONFIDENTIAL
+pl/mail_T18_C2_4f6fdc.eml,pl,Polski,T18,Insolvency compensation,Odszkodowanie z tytułu niewypłacalności,C2,CONFIDENTIAL
+pl/mail_T19_C2_8d9af2.eml,pl,Polski,T19,Tax certificate,Zaświadczenie podatkowe,C2,CONFIDENTIAL
+pl/mail_T20_C2_19131c.eml,pl,Polski,T20,Duplicate payment,Podwójna płatność,C2,CONFIDENTIAL
+pl/mail_T21_C2_35f086.eml,pl,Polski,T21,New employment,Nowe zatrudnienie,C2,CONFIDENTIAL
+pl/mail_T22_C2_71055a.eml,pl,Polski,T22,Childcare arrangements,Opieka nad dzieckiem,C2,CONFIDENTIAL
+pl/mail_T23_C2_b6fffb.eml,pl,Polski,T23,Deadline extension,Przedłużenie terminu,C2,CONFIDENTIAL
+pl/mail_T24_C2_63cc49.eml,pl,Polski,T24,Job application rejection,Odrzucenie podania o pracę,C2,CONFIDENTIAL
+pl/mail_T25_C2_57f66d.eml,pl,Polski,T25,Self-employment,Działalność na własny rachunek,C2,CONFIDENTIAL
+pl/mail_T26_C1_70a678.eml,pl,Polski,T26,Attachment receipt,Potwierdzenie załączników,C1,INTERNAL
+cs/mail_T01_C0_6084eb.eml,cs,Čeština,T01,Registration status,Stav registrace,C0,PUBLIC
+cs/mail_T02_C2_bbfe5a.eml,cs,Čeština,T02,Employer certificate,Potvrzení od zaměstnavatele,C2,CONFIDENTIAL
+cs/mail_T03_C2_86b6d0.eml,cs,Čeština,T03,Benefit payment,Výplata dávky,C2,CONFIDENTIAL
+cs/mail_T04_C2_eecaab.eml,cs,Čeština,T04,Benefit calculation,Výpočet dávky,C2,CONFIDENTIAL
+cs/mail_T05_C2_8f00aa.eml,cs,Čeština,T05,Job-search activities,Aktivity při hledání práce,C2,CONFIDENTIAL
+cs/mail_T06_C2_1f4253.eml,cs,Čeština,T06,Counselling appointment,Konzultační schůzka,C2,CONFIDENTIAL
+cs/mail_T07_C2_b05611.eml,cs,Čeština,T07,Appeal against suspension,Odvolání proti pozastavení,C2,CONFIDENTIAL
+cs/mail_T08_C3_424d5e.eml,cs,Čeština,T08,Medical certificate,Lékařské potvrzení,C3,SECRET
+cs/mail_T09_C2_c16422.eml,cs,Čeština,T09,Change of address,Změna adresy,C2,CONFIDENTIAL
+cs/mail_T10_C3_629958.eml,cs,Čeština,T10,Bank details,Bankovní údaje,C3,SECRET
+cs/mail_T11_C2_fc9b96.eml,cs,Čeština,T11,Interim earnings,Mezivýdělek,C2,CONFIDENTIAL
+cs/mail_T12_C1_8e6d41.eml,cs,Čeština,T12,Short-time work,Zkrácená pracovní doba,C1,INTERNAL
+cs/mail_T13_C2_96f0a0.eml,cs,Čeština,T13,Missing documents,Chybějící dokumenty,C2,CONFIDENTIAL
+cs/mail_T14_C1_5b0381.eml,cs,Čeština,T14,Portal access,Přístup k portálu,C1,INTERNAL
+cs/mail_T15_C2_519b79.eml,cs,Čeština,T15,Absence abroad,Nepřítomnost v zahraničí,C2,CONFIDENTIAL
+cs/mail_T16_C0_e71903.eml,cs,Čeština,T16,Training course,Školení,C0,PUBLIC
+cs/mail_T17_C2_7da8d9.eml,cs,Čeština,T17,Job interview,Pracovní pohovor,C2,CONFIDENTIAL
+cs/mail_T18_C2_6269e3.eml,cs,Čeština,T18,Insolvency compensation,Náhrada při platební neschopnosti,C2,CONFIDENTIAL
+cs/mail_T19_C2_2612ec.eml,cs,Čeština,T19,Tax certificate,Daňové potvrzení,C2,CONFIDENTIAL
+cs/mail_T20_C2_9d2d3b.eml,cs,Čeština,T20,Duplicate payment,Dvojí platba,C2,CONFIDENTIAL
+cs/mail_T21_C2_138aa9.eml,cs,Čeština,T21,New employment,Nové zaměstnání,C2,CONFIDENTIAL
+cs/mail_T22_C2_4af34d.eml,cs,Čeština,T22,Childcare arrangements,Péče o děti,C2,CONFIDENTIAL
+cs/mail_T23_C2_6b3d43.eml,cs,Čeština,T23,Deadline extension,Prodloužení lhůty,C2,CONFIDENTIAL
+cs/mail_T24_C2_d5dcea.eml,cs,Čeština,T24,Job application rejection,Odmítnutí žádosti o práci,C2,CONFIDENTIAL
+cs/mail_T25_C2_5f4a5f.eml,cs,Čeština,T25,Self-employment,Samostatná výdělečná činnost,C2,CONFIDENTIAL
+cs/mail_T26_C1_aee485.eml,cs,Čeština,T26,Attachment receipt,Potvrzení příloh,C1,INTERNAL
+sk/mail_T01_C0_42c0f6.eml,sk,Slovenčina,T01,Registration status,Stav registrácie,C0,PUBLIC
+sk/mail_T02_C2_2a2506.eml,sk,Slovenčina,T02,Employer certificate,Potvrdenie od zamestnávateľa,C2,CONFIDENTIAL
+sk/mail_T03_C2_926df2.eml,sk,Slovenčina,T03,Benefit payment,Výplata dávky,C2,CONFIDENTIAL
+sk/mail_T04_C2_fbd7f2.eml,sk,Slovenčina,T04,Benefit calculation,Výpočet dávky,C2,CONFIDENTIAL
+sk/mail_T05_C2_e15391.eml,sk,Slovenčina,T05,Job-search activities,Aktivity pri hľadaní práce,C2,CONFIDENTIAL
+sk/mail_T06_C2_c1fde3.eml,sk,Slovenčina,T06,Counselling appointment,Poradenské stretnutie,C2,CONFIDENTIAL
+sk/mail_T07_C2_3c771e.eml,sk,Slovenčina,T07,Appeal against suspension,Odvolanie proti pozastaveniu,C2,CONFIDENTIAL
+sk/mail_T08_C3_4ae19d.eml,sk,Slovenčina,T08,Medical certificate,Lekárske potvrdenie,C3,SECRET
+sk/mail_T09_C2_bd8374.eml,sk,Slovenčina,T09,Change of address,Zmena adresy,C2,CONFIDENTIAL
+sk/mail_T10_C3_2fb405.eml,sk,Slovenčina,T10,Bank details,Bankové údaje,C3,SECRET
+sk/mail_T11_C2_dfbd7e.eml,sk,Slovenčina,T11,Interim earnings,Medzizárobok,C2,CONFIDENTIAL
+sk/mail_T12_C1_d4d507.eml,sk,Slovenčina,T12,Short-time work,Skrátený pracovný čas,C1,INTERNAL
+sk/mail_T13_C2_c086c4.eml,sk,Slovenčina,T13,Missing documents,Chýbajúce dokumenty,C2,CONFIDENTIAL
+sk/mail_T14_C1_775bb6.eml,sk,Slovenčina,T14,Portal access,Prístup k portálu,C1,INTERNAL
+sk/mail_T15_C2_28471d.eml,sk,Slovenčina,T15,Absence abroad,Neprítomnosť v zahraničí,C2,CONFIDENTIAL
+sk/mail_T16_C0_568bac.eml,sk,Slovenčina,T16,Training course,Vzdelávací kurz,C0,PUBLIC
+sk/mail_T17_C2_9c1389.eml,sk,Slovenčina,T17,Job interview,Pracovný pohovor,C2,CONFIDENTIAL
+sk/mail_T18_C2_45c9c1.eml,sk,Slovenčina,T18,Insolvency compensation,Náhrada pri platobnej neschopnosti,C2,CONFIDENTIAL
+sk/mail_T19_C2_1b24e5.eml,sk,Slovenčina,T19,Tax certificate,Daňové potvrdenie,C2,CONFIDENTIAL
+sk/mail_T20_C2_37dfaf.eml,sk,Slovenčina,T20,Duplicate payment,Dvojitá platba,C2,CONFIDENTIAL
+sk/mail_T21_C2_d4e8da.eml,sk,Slovenčina,T21,New employment,Nové zamestnanie,C2,CONFIDENTIAL
+sk/mail_T22_C2_a61676.eml,sk,Slovenčina,T22,Childcare arrangements,Starostlivosť o dieťa,C2,CONFIDENTIAL
+sk/mail_T23_C2_6b84eb.eml,sk,Slovenčina,T23,Deadline extension,Predĺženie lehoty,C2,CONFIDENTIAL
+sk/mail_T24_C2_6622f3.eml,sk,Slovenčina,T24,Job application rejection,Odmietnutie žiadosti o prácu,C2,CONFIDENTIAL
+sk/mail_T25_C2_828f1f.eml,sk,Slovenčina,T25,Self-employment,Samostatná zárobková činnosť,C2,CONFIDENTIAL
+sk/mail_T26_C1_a23981.eml,sk,Slovenčina,T26,Attachment receipt,Potvrdenie príloh,C1,INTERNAL
+sl/mail_T01_C0_d943bc.eml,sl,Slovenščina,T01,Registration status,Stanje prijave,C0,PUBLIC
+sl/mail_T02_C2_dbdbd9.eml,sl,Slovenščina,T02,Employer certificate,Potrdilo delodajalca,C2,CONFIDENTIAL
+sl/mail_T03_C2_96441d.eml,sl,Slovenščina,T03,Benefit payment,Izplačilo nadomestila,C2,CONFIDENTIAL
+sl/mail_T04_C2_8aa254.eml,sl,Slovenščina,T04,Benefit calculation,Izračun nadomestila,C2,CONFIDENTIAL
+sl/mail_T05_C2_64f860.eml,sl,Slovenščina,T05,Job-search activities,Aktivnosti iskanja zaposlitve,C2,CONFIDENTIAL
+sl/mail_T06_C2_f8114b.eml,sl,Slovenščina,T06,Counselling appointment,Svetovalni sestanek,C2,CONFIDENTIAL
+sl/mail_T07_C2_7b2591.eml,sl,Slovenščina,T07,Appeal against suspension,Pritožba zoper začasno ustavitev,C2,CONFIDENTIAL
+sl/mail_T08_C3_0c7c55.eml,sl,Slovenščina,T08,Medical certificate,Zdravniško potrdilo,C3,SECRET
+sl/mail_T09_C2_9ad005.eml,sl,Slovenščina,T09,Change of address,Sprememba naslova,C2,CONFIDENTIAL
+sl/mail_T10_C3_aaa098.eml,sl,Slovenščina,T10,Bank details,Bančni podatki,C3,SECRET
+sl/mail_T11_C2_11e4ef.eml,sl,Slovenščina,T11,Interim earnings,Vmesni zaslužek,C2,CONFIDENTIAL
+sl/mail_T12_C1_48520f.eml,sl,Slovenščina,T12,Short-time work,Delo s skrajšanim časom,C1,INTERNAL
+sl/mail_T13_C2_7cdf93.eml,sl,Slovenščina,T13,Missing documents,Manjkajoči dokumenti,C2,CONFIDENTIAL
+sl/mail_T14_C1_e4f143.eml,sl,Slovenščina,T14,Portal access,Dostop do portala,C1,INTERNAL
+sl/mail_T15_C2_561a11.eml,sl,Slovenščina,T15,Absence abroad,Odsotnost v tujini,C2,CONFIDENTIAL
+sl/mail_T16_C0_bd264b.eml,sl,Slovenščina,T16,Training course,Tečaj usposabljanja,C0,PUBLIC
+sl/mail_T17_C2_b2436e.eml,sl,Slovenščina,T17,Job interview,Razgovor za zaposlitev,C2,CONFIDENTIAL
+sl/mail_T18_C2_8024d9.eml,sl,Slovenščina,T18,Insolvency compensation,Nadomestilo ob insolventnosti,C2,CONFIDENTIAL
+sl/mail_T19_C2_03df14.eml,sl,Slovenščina,T19,Tax certificate,Davčno potrdilo,C2,CONFIDENTIAL
+sl/mail_T20_C2_cc5709.eml,sl,Slovenščina,T20,Duplicate payment,Dvojno plačilo,C2,CONFIDENTIAL
+sl/mail_T21_C2_f62551.eml,sl,Slovenščina,T21,New employment,Nova zaposlitev,C2,CONFIDENTIAL
+sl/mail_T22_C2_1f84cd.eml,sl,Slovenščina,T22,Childcare arrangements,Varstvo otrok,C2,CONFIDENTIAL
+sl/mail_T23_C2_09e595.eml,sl,Slovenščina,T23,Deadline extension,Podaljšanje roka,C2,CONFIDENTIAL
+sl/mail_T24_C2_cb9ade.eml,sl,Slovenščina,T24,Job application rejection,Zavrnitev prijave na delovno mesto,C2,CONFIDENTIAL
+sl/mail_T25_C2_113c29.eml,sl,Slovenščina,T25,Self-employment,Samostojna dejavnost,C2,CONFIDENTIAL
+sl/mail_T26_C1_0f724c.eml,sl,Slovenščina,T26,Attachment receipt,Potrdilo o prilogah,C1,INTERNAL
+hr/mail_T01_C0_d06efa.eml,hr,Hrvatski,T01,Registration status,Status prijave,C0,PUBLIC
+hr/mail_T02_C2_504abb.eml,hr,Hrvatski,T02,Employer certificate,Potvrda poslodavca,C2,CONFIDENTIAL
+hr/mail_T03_C2_70654a.eml,hr,Hrvatski,T03,Benefit payment,Isplata naknade,C2,CONFIDENTIAL
+hr/mail_T04_C2_4b8b21.eml,hr,Hrvatski,T04,Benefit calculation,Obračun naknade,C2,CONFIDENTIAL
+hr/mail_T05_C2_63f9d6.eml,hr,Hrvatski,T05,Job-search activities,Aktivnosti traženja posla,C2,CONFIDENTIAL
+hr/mail_T06_C2_9b650e.eml,hr,Hrvatski,T06,Counselling appointment,Savjetodavni sastanak,C2,CONFIDENTIAL
+hr/mail_T07_C2_1d0235.eml,hr,Hrvatski,T07,Appeal against suspension,Žalba na obustavu,C2,CONFIDENTIAL
+hr/mail_T08_C3_6c9f55.eml,hr,Hrvatski,T08,Medical certificate,Liječnička potvrda,C3,SECRET
+hr/mail_T09_C2_a12b87.eml,hr,Hrvatski,T09,Change of address,Promjena adrese,C2,CONFIDENTIAL
+hr/mail_T10_C3_0227b1.eml,hr,Hrvatski,T10,Bank details,Bankovni podaci,C3,SECRET
+hr/mail_T11_C2_16154b.eml,hr,Hrvatski,T11,Interim earnings,Privremena zarada,C2,CONFIDENTIAL
+hr/mail_T12_C1_e94273.eml,hr,Hrvatski,T12,Short-time work,Skraćeno radno vrijeme,C1,INTERNAL
+hr/mail_T13_C2_3cd7c8.eml,hr,Hrvatski,T13,Missing documents,Dokumenti koji nedostaju,C2,CONFIDENTIAL
+hr/mail_T14_C1_a40143.eml,hr,Hrvatski,T14,Portal access,Pristup portalu,C1,INTERNAL
+hr/mail_T15_C2_2bd040.eml,hr,Hrvatski,T15,Absence abroad,Odsutnost u inozemstvu,C2,CONFIDENTIAL
+hr/mail_T16_C0_c63eaf.eml,hr,Hrvatski,T16,Training course,Tečaj osposobljavanja,C0,PUBLIC
+hr/mail_T17_C2_db2bb0.eml,hr,Hrvatski,T17,Job interview,Razgovor za posao,C2,CONFIDENTIAL
+hr/mail_T18_C2_38fbcd.eml,hr,Hrvatski,T18,Insolvency compensation,Naknada zbog nesolventnosti,C2,CONFIDENTIAL
+hr/mail_T19_C2_9e6432.eml,hr,Hrvatski,T19,Tax certificate,Porezna potvrda,C2,CONFIDENTIAL
+hr/mail_T20_C2_4a8953.eml,hr,Hrvatski,T20,Duplicate payment,Dvostruka uplata,C2,CONFIDENTIAL
+hr/mail_T21_C2_999c61.eml,hr,Hrvatski,T21,New employment,Novo zaposlenje,C2,CONFIDENTIAL
+hr/mail_T22_C2_e135f2.eml,hr,Hrvatski,T22,Childcare arrangements,Briga o djeci,C2,CONFIDENTIAL
+hr/mail_T23_C2_fb554a.eml,hr,Hrvatski,T23,Deadline extension,Produljenje roka,C2,CONFIDENTIAL
+hr/mail_T24_C2_abc478.eml,hr,Hrvatski,T24,Job application rejection,Odbijena prijava za posao,C2,CONFIDENTIAL
+hr/mail_T25_C2_b32e16.eml,hr,Hrvatski,T25,Self-employment,Samostalna djelatnost,C2,CONFIDENTIAL
+hr/mail_T26_C1_0ef76c.eml,hr,Hrvatski,T26,Attachment receipt,Potvrda o privicima,C1,INTERNAL
+sr/mail_T01_C0_12ee42.eml,sr,Српски,T01,Registration status,Статус пријаве,C0,PUBLIC
+sr/mail_T02_C2_af27ee.eml,sr,Српски,T02,Employer certificate,Потврда послодавца,C2,CONFIDENTIAL
+sr/mail_T03_C2_8c2c29.eml,sr,Српски,T03,Benefit payment,Исплата накнаде,C2,CONFIDENTIAL
+sr/mail_T04_C2_56815b.eml,sr,Српски,T04,Benefit calculation,Обрачун накнаде,C2,CONFIDENTIAL
+sr/mail_T05_C2_233171.eml,sr,Српски,T05,Job-search activities,Активности тражења посла,C2,CONFIDENTIAL
+sr/mail_T06_C2_417786.eml,sr,Српски,T06,Counselling appointment,Саветодавни састанак,C2,CONFIDENTIAL
+sr/mail_T07_C2_78e1f1.eml,sr,Српски,T07,Appeal against suspension,Жалба на обуставу,C2,CONFIDENTIAL
+sr/mail_T08_C3_fc36fb.eml,sr,Српски,T08,Medical certificate,Лекарско уверење,C3,SECRET
+sr/mail_T09_C2_71a096.eml,sr,Српски,T09,Change of address,Промена адресе,C2,CONFIDENTIAL
+sr/mail_T10_C3_51ea03.eml,sr,Српски,T10,Bank details,Банкарски подаци,C3,SECRET
+sr/mail_T11_C2_1b52ff.eml,sr,Српски,T11,Interim earnings,Привремена зарада,C2,CONFIDENTIAL
+sr/mail_T12_C1_816c25.eml,sr,Српски,T12,Short-time work,Скраћено радно време,C1,INTERNAL
+sr/mail_T13_C2_ac19dc.eml,sr,Српски,T13,Missing documents,Документи који недостају,C2,CONFIDENTIAL
+sr/mail_T14_C1_e74665.eml,sr,Српски,T14,Portal access,Приступ порталу,C1,INTERNAL
+sr/mail_T15_C2_0438c8.eml,sr,Српски,T15,Absence abroad,Одсуство у иностранству,C2,CONFIDENTIAL
+sr/mail_T16_C0_b9f840.eml,sr,Српски,T16,Training course,Курс обуке,C0,PUBLIC
+sr/mail_T17_C2_ef245a.eml,sr,Српски,T17,Job interview,Разговор за посао,C2,CONFIDENTIAL
+sr/mail_T18_C2_ff9f75.eml,sr,Српски,T18,Insolvency compensation,Накнада због несолвентности,C2,CONFIDENTIAL
+sr/mail_T19_C2_5d08fb.eml,sr,Српски,T19,Tax certificate,Пореско уверење,C2,CONFIDENTIAL
+sr/mail_T20_C2_bf8389.eml,sr,Српски,T20,Duplicate payment,Двострука уплата,C2,CONFIDENTIAL
+sr/mail_T21_C2_ed0658.eml,sr,Српски,T21,New employment,Ново запослење,C2,CONFIDENTIAL
+sr/mail_T22_C2_ca70be.eml,sr,Српски,T22,Childcare arrangements,Брига о деци,C2,CONFIDENTIAL
+sr/mail_T23_C2_2b21b7.eml,sr,Српски,T23,Deadline extension,Продужетак рока,C2,CONFIDENTIAL
+sr/mail_T24_C2_094842.eml,sr,Српски,T24,Job application rejection,Одбијена пријава за посао,C2,CONFIDENTIAL
+sr/mail_T25_C2_64f76e.eml,sr,Српски,T25,Self-employment,Самостална делатност,C2,CONFIDENTIAL
+sr/mail_T26_C1_1aeb22.eml,sr,Српски,T26,Attachment receipt,Потврда прилога,C1,INTERNAL
+bs/mail_T01_C0_7120ea.eml,bs,Bosanski,T01,Registration status,Status prijave,C0,PUBLIC
+bs/mail_T02_C2_bc66ee.eml,bs,Bosanski,T02,Employer certificate,Potvrda poslodavca,C2,CONFIDENTIAL
+bs/mail_T03_C2_1c2177.eml,bs,Bosanski,T03,Benefit payment,Isplata naknade,C2,CONFIDENTIAL
+bs/mail_T04_C2_ba5c19.eml,bs,Bosanski,T04,Benefit calculation,Obračun naknade,C2,CONFIDENTIAL
+bs/mail_T05_C2_545142.eml,bs,Bosanski,T05,Job-search activities,Aktivnosti traženja posla,C2,CONFIDENTIAL
+bs/mail_T06_C2_6e410d.eml,bs,Bosanski,T06,Counselling appointment,Savjetodavni sastanak,C2,CONFIDENTIAL
+bs/mail_T07_C2_28a402.eml,bs,Bosanski,T07,Appeal against suspension,Žalba na obustavu,C2,CONFIDENTIAL
+bs/mail_T08_C3_e1c9d7.eml,bs,Bosanski,T08,Medical certificate,Ljekarsko uvjerenje,C3,SECRET
+bs/mail_T09_C2_3bdc08.eml,bs,Bosanski,T09,Change of address,Promjena adrese,C2,CONFIDENTIAL
+bs/mail_T10_C3_81186c.eml,bs,Bosanski,T10,Bank details,Bankovni podaci,C3,SECRET
+bs/mail_T11_C2_3cf2f7.eml,bs,Bosanski,T11,Interim earnings,Privremena zarada,C2,CONFIDENTIAL
+bs/mail_T12_C1_7714dd.eml,bs,Bosanski,T12,Short-time work,Skraćeno radno vrijeme,C1,INTERNAL
+bs/mail_T13_C2_0e0e88.eml,bs,Bosanski,T13,Missing documents,Dokumenti koji nedostaju,C2,CONFIDENTIAL
+bs/mail_T14_C1_50a2a6.eml,bs,Bosanski,T14,Portal access,Pristup portalu,C1,INTERNAL
+bs/mail_T15_C2_9d3531.eml,bs,Bosanski,T15,Absence abroad,Odsustvo u inostranstvu,C2,CONFIDENTIAL
+bs/mail_T16_C0_a793de.eml,bs,Bosanski,T16,Training course,Kurs obuke,C0,PUBLIC
+bs/mail_T17_C2_607b06.eml,bs,Bosanski,T17,Job interview,Razgovor za posao,C2,CONFIDENTIAL
+bs/mail_T18_C2_3a32db.eml,bs,Bosanski,T18,Insolvency compensation,Naknada zbog nesolventnosti,C2,CONFIDENTIAL
+bs/mail_T19_C2_ae28ab.eml,bs,Bosanski,T19,Tax certificate,Porezna potvrda,C2,CONFIDENTIAL
+bs/mail_T20_C2_0b52dc.eml,bs,Bosanski,T20,Duplicate payment,Dvostruka uplata,C2,CONFIDENTIAL
+bs/mail_T21_C2_5a6548.eml,bs,Bosanski,T21,New employment,Novo zaposlenje,C2,CONFIDENTIAL
+bs/mail_T22_C2_1db80f.eml,bs,Bosanski,T22,Childcare arrangements,Briga o djeci,C2,CONFIDENTIAL
+bs/mail_T23_C2_f8064e.eml,bs,Bosanski,T23,Deadline extension,Produženje roka,C2,CONFIDENTIAL
+bs/mail_T24_C2_7f7f23.eml,bs,Bosanski,T24,Job application rejection,Odbijena prijava za posao,C2,CONFIDENTIAL
+bs/mail_T25_C2_05dda8.eml,bs,Bosanski,T25,Self-employment,Samostalna djelatnost,C2,CONFIDENTIAL
+bs/mail_T26_C1_81aac8.eml,bs,Bosanski,T26,Attachment receipt,Potvrda priloga,C1,INTERNAL
+bg/mail_T01_C0_fa1f40.eml,bg,Български,T01,Registration status,Статус на регистрацията,C0,PUBLIC
+bg/mail_T02_C2_817992.eml,bg,Български,T02,Employer certificate,Удостоверение от работодател,C2,CONFIDENTIAL
+bg/mail_T03_C2_de13fa.eml,bg,Български,T03,Benefit payment,Изплащане на обезщетение,C2,CONFIDENTIAL
+bg/mail_T04_C2_00c5a9.eml,bg,Български,T04,Benefit calculation,Изчисляване на обезщетение,C2,CONFIDENTIAL
+bg/mail_T05_C2_beebd6.eml,bg,Български,T05,Job-search activities,Дейности за търсене на работа,C2,CONFIDENTIAL
+bg/mail_T06_C2_f9d084.eml,bg,Български,T06,Counselling appointment,Консултативна среща,C2,CONFIDENTIAL
+bg/mail_T07_C2_1b9573.eml,bg,Български,T07,Appeal against suspension,Жалба срещу спиране,C2,CONFIDENTIAL
+bg/mail_T08_C3_132b0b.eml,bg,Български,T08,Medical certificate,Медицинско удостоверение,C3,SECRET
+bg/mail_T09_C2_1c9baa.eml,bg,Български,T09,Change of address,Промяна на адрес,C2,CONFIDENTIAL
+bg/mail_T10_C3_737fb3.eml,bg,Български,T10,Bank details,Банкови данни,C3,SECRET
+bg/mail_T11_C2_5936b1.eml,bg,Български,T11,Interim earnings,Междинни доходи,C2,CONFIDENTIAL
+bg/mail_T12_C1_f3c3fc.eml,bg,Български,T12,Short-time work,Намалено работно време,C1,INTERNAL
+bg/mail_T13_C2_465151.eml,bg,Български,T13,Missing documents,Липсващи документи,C2,CONFIDENTIAL
+bg/mail_T14_C1_2c6119.eml,bg,Български,T14,Portal access,Достъп до портала,C1,INTERNAL
+bg/mail_T15_C2_0055a5.eml,bg,Български,T15,Absence abroad,Отсъствие в чужбина,C2,CONFIDENTIAL
+bg/mail_T16_C0_dd9f6d.eml,bg,Български,T16,Training course,Курс за обучение,C0,PUBLIC
+bg/mail_T17_C2_81771a.eml,bg,Български,T17,Job interview,Интервю за работа,C2,CONFIDENTIAL
+bg/mail_T18_C2_e05862.eml,bg,Български,T18,Insolvency compensation,Обезщетение при несъстоятелност,C2,CONFIDENTIAL
+bg/mail_T19_C2_3f7485.eml,bg,Български,T19,Tax certificate,Данъчно удостоверение,C2,CONFIDENTIAL
+bg/mail_T20_C2_07a615.eml,bg,Български,T20,Duplicate payment,Двойно плащане,C2,CONFIDENTIAL
+bg/mail_T21_C2_dcfac9.eml,bg,Български,T21,New employment,Нова работа,C2,CONFIDENTIAL
+bg/mail_T22_C2_3885ec.eml,bg,Български,T22,Childcare arrangements,Грижи за деца,C2,CONFIDENTIAL
+bg/mail_T23_C2_ec570a.eml,bg,Български,T23,Deadline extension,Удължаване на срока,C2,CONFIDENTIAL
+bg/mail_T24_C2_ea6b83.eml,bg,Български,T24,Job application rejection,Отказ за кандидатура за работа,C2,CONFIDENTIAL
+bg/mail_T25_C2_83b797.eml,bg,Български,T25,Self-employment,Самостоятелна дейност,C2,CONFIDENTIAL
+bg/mail_T26_C1_85c875.eml,bg,Български,T26,Attachment receipt,Потвърждение за приложенията,C1,INTERNAL
+ro/mail_T01_C0_44d93a.eml,ro,Română,T01,Registration status,Starea înregistrării,C0,PUBLIC
+ro/mail_T02_C2_d130f2.eml,ro,Română,T02,Employer certificate,Adeverință de la angajator,C2,CONFIDENTIAL
+ro/mail_T03_C2_7074e1.eml,ro,Română,T03,Benefit payment,Plata indemnizației,C2,CONFIDENTIAL
+ro/mail_T04_C2_54e52d.eml,ro,Română,T04,Benefit calculation,Calculul indemnizației,C2,CONFIDENTIAL
+ro/mail_T05_C2_0896d7.eml,ro,Română,T05,Job-search activities,Activități de căutare a unui loc de muncă,C2,CONFIDENTIAL
+ro/mail_T06_C2_b1e343.eml,ro,Română,T06,Counselling appointment,Programare de consiliere,C2,CONFIDENTIAL
+ro/mail_T07_C2_5ce2a0.eml,ro,Română,T07,Appeal against suspension,Contestație privind suspendarea,C2,CONFIDENTIAL
+ro/mail_T08_C3_c8b863.eml,ro,Română,T08,Medical certificate,Certificat medical,C3,SECRET
+ro/mail_T09_C2_bca92d.eml,ro,Română,T09,Change of address,Schimbarea adresei,C2,CONFIDENTIAL
+ro/mail_T10_C3_567a9c.eml,ro,Română,T10,Bank details,Date bancare,C3,SECRET
+ro/mail_T11_C2_a47cec.eml,ro,Română,T11,Interim earnings,Venit intermediar,C2,CONFIDENTIAL
+ro/mail_T12_C1_5f6b5d.eml,ro,Română,T12,Short-time work,Program de lucru redus,C1,INTERNAL
+ro/mail_T13_C2_7342cc.eml,ro,Română,T13,Missing documents,Documente lipsă,C2,CONFIDENTIAL
+ro/mail_T14_C1_1fc5a1.eml,ro,Română,T14,Portal access,Acces la portal,C1,INTERNAL
+ro/mail_T15_C2_1eb430.eml,ro,Română,T15,Absence abroad,Absență în străinătate,C2,CONFIDENTIAL
+ro/mail_T16_C0_b72db4.eml,ro,Română,T16,Training course,Curs de formare,C0,PUBLIC
+ro/mail_T17_C2_6739fd.eml,ro,Română,T17,Job interview,Interviu de angajare,C2,CONFIDENTIAL
+ro/mail_T18_C2_627249.eml,ro,Română,T18,Insolvency compensation,Indemnizație de insolvabilitate,C2,CONFIDENTIAL
+ro/mail_T19_C2_50da2f.eml,ro,Română,T19,Tax certificate,Adeverință fiscală,C2,CONFIDENTIAL
+ro/mail_T20_C2_7668bc.eml,ro,Română,T20,Duplicate payment,Plată dublă,C2,CONFIDENTIAL
+ro/mail_T21_C2_95a7d4.eml,ro,Română,T21,New employment,Un nou loc de muncă,C2,CONFIDENTIAL
+ro/mail_T22_C2_6c576d.eml,ro,Română,T22,Childcare arrangements,Îngrijirea copiilor,C2,CONFIDENTIAL
+ro/mail_T23_C2_118a41.eml,ro,Română,T23,Deadline extension,Prelungirea termenului,C2,CONFIDENTIAL
+ro/mail_T24_C2_c2d2fa.eml,ro,Română,T24,Job application rejection,Respingerea candidaturii,C2,CONFIDENTIAL
+ro/mail_T25_C2_67752a.eml,ro,Română,T25,Self-employment,Activitate independentă,C2,CONFIDENTIAL
+ro/mail_T26_C1_5774a5.eml,ro,Română,T26,Attachment receipt,Confirmarea atașamentelor,C1,INTERNAL
+hu/mail_T01_C0_6265f1.eml,hu,Magyar,T01,Registration status,Regisztráció állapota,C0,PUBLIC
+hu/mail_T02_C2_8d51e3.eml,hu,Magyar,T02,Employer certificate,Munkáltatói igazolás,C2,CONFIDENTIAL
+hu/mail_T03_C2_d58e8d.eml,hu,Magyar,T03,Benefit payment,Ellátás kifizetése,C2,CONFIDENTIAL
+hu/mail_T04_C2_62b431.eml,hu,Magyar,T04,Benefit calculation,Ellátás kiszámítása,C2,CONFIDENTIAL
+hu/mail_T05_C2_0269cb.eml,hu,Magyar,T05,Job-search activities,Álláskeresési tevékenységek,C2,CONFIDENTIAL
+hu/mail_T06_C2_ff3551.eml,hu,Magyar,T06,Counselling appointment,Tanácsadási időpont,C2,CONFIDENTIAL
+hu/mail_T07_C2_b83a50.eml,hu,Magyar,T07,Appeal against suspension,Fellebbezés a felfüggesztés ellen,C2,CONFIDENTIAL
+hu/mail_T08_C3_ef8270.eml,hu,Magyar,T08,Medical certificate,Orvosi igazolás,C3,SECRET
+hu/mail_T09_C2_14b447.eml,hu,Magyar,T09,Change of address,Lakcímváltozás,C2,CONFIDENTIAL
+hu/mail_T10_C3_e7ee2a.eml,hu,Magyar,T10,Bank details,Banki adatok,C3,SECRET
+hu/mail_T11_C2_ec6564.eml,hu,Magyar,T11,Interim earnings,Időközi kereset,C2,CONFIDENTIAL
+hu/mail_T12_C1_c95c6f.eml,hu,Magyar,T12,Short-time work,Rövidített munkaidő,C1,INTERNAL
+hu/mail_T13_C2_15ef4f.eml,hu,Magyar,T13,Missing documents,Hiányzó dokumentumok,C2,CONFIDENTIAL
+hu/mail_T14_C1_0326a8.eml,hu,Magyar,T14,Portal access,Portálhozzáférés,C1,INTERNAL
+hu/mail_T15_C2_fc44ef.eml,hu,Magyar,T15,Absence abroad,Külföldi távollét,C2,CONFIDENTIAL
+hu/mail_T16_C0_1f3082.eml,hu,Magyar,T16,Training course,Képzési tanfolyam,C0,PUBLIC
+hu/mail_T17_C2_72394c.eml,hu,Magyar,T17,Job interview,Állásinterjú,C2,CONFIDENTIAL
+hu/mail_T18_C2_b07052.eml,hu,Magyar,T18,Insolvency compensation,Fizetésképtelenségi kártérítés,C2,CONFIDENTIAL
+hu/mail_T19_C2_8c77b2.eml,hu,Magyar,T19,Tax certificate,Adóigazolás,C2,CONFIDENTIAL
+hu/mail_T20_C2_588b63.eml,hu,Magyar,T20,Duplicate payment,Kettős kifizetés,C2,CONFIDENTIAL
+hu/mail_T21_C2_7326f1.eml,hu,Magyar,T21,New employment,Új munkahely,C2,CONFIDENTIAL
+hu/mail_T22_C2_389c11.eml,hu,Magyar,T22,Childcare arrangements,Gyermekfelügyelet,C2,CONFIDENTIAL
+hu/mail_T23_C2_8c3119.eml,hu,Magyar,T23,Deadline extension,Határidő-hosszabbítás,C2,CONFIDENTIAL
+hu/mail_T24_C2_0964ad.eml,hu,Magyar,T24,Job application rejection,Álláspályázat elutasítása,C2,CONFIDENTIAL
+hu/mail_T25_C2_c048f8.eml,hu,Magyar,T25,Self-employment,Önálló tevékenység,C2,CONFIDENTIAL
+hu/mail_T26_C1_6503f8.eml,hu,Magyar,T26,Attachment receipt,Mellékletek átvételének visszaigazolása,C1,INTERNAL
+el/mail_T01_C0_319594.eml,el,Ελληνικά,T01,Registration status,Κατάσταση εγγραφής,C0,PUBLIC
+el/mail_T02_C2_2bb82d.eml,el,Ελληνικά,T02,Employer certificate,Βεβαίωση εργοδότη,C2,CONFIDENTIAL
+el/mail_T03_C2_611cdc.eml,el,Ελληνικά,T03,Benefit payment,Καταβολή επιδόματος,C2,CONFIDENTIAL
+el/mail_T04_C2_6bc3ca.eml,el,Ελληνικά,T04,Benefit calculation,Υπολογισμός επιδόματος,C2,CONFIDENTIAL
+el/mail_T05_C2_70dec6.eml,el,Ελληνικά,T05,Job-search activities,Ενέργειες αναζήτησης εργασίας,C2,CONFIDENTIAL
+el/mail_T06_C2_46ccad.eml,el,Ελληνικά,T06,Counselling appointment,Συνάντηση συμβουλευτικής,C2,CONFIDENTIAL
+el/mail_T07_C2_4c60db.eml,el,Ελληνικά,T07,Appeal against suspension,Ένσταση κατά της αναστολής,C2,CONFIDENTIAL
+el/mail_T08_C3_02b8b9.eml,el,Ελληνικά,T08,Medical certificate,Ιατρική βεβαίωση,C3,SECRET
+el/mail_T09_C2_0b2de4.eml,el,Ελληνικά,T09,Change of address,Αλλαγή διεύθυνσης,C2,CONFIDENTIAL
+el/mail_T10_C3_a37906.eml,el,Ελληνικά,T10,Bank details,Τραπεζικά στοιχεία,C3,SECRET
+el/mail_T11_C2_073e6e.eml,el,Ελληνικά,T11,Interim earnings,Ενδιάμεσο εισόδημα,C2,CONFIDENTIAL
+el/mail_T12_C1_a85cba.eml,el,Ελληνικά,T12,Short-time work,Μειωμένο ωράριο εργασίας,C1,INTERNAL
+el/mail_T13_C2_e2b978.eml,el,Ελληνικά,T13,Missing documents,Έγγραφα που λείπουν,C2,CONFIDENTIAL
+el/mail_T14_C1_da74eb.eml,el,Ελληνικά,T14,Portal access,Πρόσβαση στην πύλη,C1,INTERNAL
+el/mail_T15_C2_d1579b.eml,el,Ελληνικά,T15,Absence abroad,Απουσία στο εξωτερικό,C2,CONFIDENTIAL
+el/mail_T16_C0_41806d.eml,el,Ελληνικά,T16,Training course,Εκπαιδευτικό σεμινάριο,C0,PUBLIC
+el/mail_T17_C2_cd0c72.eml,el,Ελληνικά,T17,Job interview,Συνέντευξη εργασίας,C2,CONFIDENTIAL
+el/mail_T18_C2_daa89e.eml,el,Ελληνικά,T18,Insolvency compensation,Αποζημίωση αφερεγγυότητας,C2,CONFIDENTIAL
+el/mail_T19_C2_0bb4fb.eml,el,Ελληνικά,T19,Tax certificate,Φορολογική βεβαίωση,C2,CONFIDENTIAL
+el/mail_T20_C2_908410.eml,el,Ελληνικά,T20,Duplicate payment,Διπλή πληρωμή,C2,CONFIDENTIAL
+el/mail_T21_C2_f710ed.eml,el,Ελληνικά,T21,New employment,Νέα εργασία,C2,CONFIDENTIAL
+el/mail_T22_C2_1d2c36.eml,el,Ελληνικά,T22,Childcare arrangements,Φροντίδα παιδιών,C2,CONFIDENTIAL
+el/mail_T23_C2_db7e11.eml,el,Ελληνικά,T23,Deadline extension,Παράταση προθεσμίας,C2,CONFIDENTIAL
+el/mail_T24_C2_6d8b99.eml,el,Ελληνικά,T24,Job application rejection,Απόρριψη αίτησης εργασίας,C2,CONFIDENTIAL
+el/mail_T25_C2_e4a8e0.eml,el,Ελληνικά,T25,Self-employment,Αυτοαπασχόληση,C2,CONFIDENTIAL
+el/mail_T26_C1_b0c953.eml,el,Ελληνικά,T26,Attachment receipt,Επιβεβαίωση συνημμένων,C1,INTERNAL
+tr/mail_T01_C0_6c9a19.eml,tr,Türkçe,T01,Registration status,Kayıt durumu,C0,PUBLIC
+tr/mail_T02_C2_310159.eml,tr,Türkçe,T02,Employer certificate,İşveren belgesi,C2,CONFIDENTIAL
+tr/mail_T03_C2_ce6661.eml,tr,Türkçe,T03,Benefit payment,Ödenek ödemesi,C2,CONFIDENTIAL
+tr/mail_T04_C2_1d3f40.eml,tr,Türkçe,T04,Benefit calculation,Ödenek hesaplaması,C2,CONFIDENTIAL
+tr/mail_T05_C2_f1c949.eml,tr,Türkçe,T05,Job-search activities,İş arama faaliyetleri,C2,CONFIDENTIAL
+tr/mail_T06_C2_ad1a6d.eml,tr,Türkçe,T06,Counselling appointment,Danışmanlık randevusu,C2,CONFIDENTIAL
+tr/mail_T07_C2_105c3b.eml,tr,Türkçe,T07,Appeal against suspension,Askıya alma kararına itiraz,C2,CONFIDENTIAL
+tr/mail_T08_C3_e02519.eml,tr,Türkçe,T08,Medical certificate,Sağlık raporu,C3,SECRET
+tr/mail_T09_C2_d1265e.eml,tr,Türkçe,T09,Change of address,Adres değişikliği,C2,CONFIDENTIAL
+tr/mail_T10_C3_6e8ff8.eml,tr,Türkçe,T10,Bank details,Banka bilgileri,C3,SECRET
+tr/mail_T11_C2_f8f10f.eml,tr,Türkçe,T11,Interim earnings,Ara kazanç,C2,CONFIDENTIAL
+tr/mail_T12_C1_fc9eca.eml,tr,Türkçe,T12,Short-time work,Kısa çalışma,C1,INTERNAL
+tr/mail_T13_C2_662c8d.eml,tr,Türkçe,T13,Missing documents,Eksik belgeler,C2,CONFIDENTIAL
+tr/mail_T14_C1_05419c.eml,tr,Türkçe,T14,Portal access,Portala erişim,C1,INTERNAL
+tr/mail_T15_C2_af898f.eml,tr,Türkçe,T15,Absence abroad,Yurt dışı yokluğu,C2,CONFIDENTIAL
+tr/mail_T16_C0_ca0afc.eml,tr,Türkçe,T16,Training course,Eğitim kursu,C0,PUBLIC
+tr/mail_T17_C2_9119b3.eml,tr,Türkçe,T17,Job interview,İş görüşmesi,C2,CONFIDENTIAL
+tr/mail_T18_C2_0cb4ab.eml,tr,Türkçe,T18,Insolvency compensation,İflas tazminatı,C2,CONFIDENTIAL
+tr/mail_T19_C2_3eca9f.eml,tr,Türkçe,T19,Tax certificate,Vergi belgesi,C2,CONFIDENTIAL
+tr/mail_T20_C2_0b91ac.eml,tr,Türkçe,T20,Duplicate payment,Çift ödeme,C2,CONFIDENTIAL
+tr/mail_T21_C2_d0e4d5.eml,tr,Türkçe,T21,New employment,Yeni iş,C2,CONFIDENTIAL
+tr/mail_T22_C2_16d1fe.eml,tr,Türkçe,T22,Childcare arrangements,Çocuk bakımı,C2,CONFIDENTIAL
+tr/mail_T23_C2_fbdede.eml,tr,Türkçe,T23,Deadline extension,Süre uzatımı,C2,CONFIDENTIAL
+tr/mail_T24_C2_3f456f.eml,tr,Türkçe,T24,Job application rejection,İş başvurusu reddi,C2,CONFIDENTIAL
+tr/mail_T25_C2_b7029e.eml,tr,Türkçe,T25,Self-employment,Serbest çalışma,C2,CONFIDENTIAL
+tr/mail_T26_C1_00268c.eml,tr,Türkçe,T26,Attachment receipt,Eklerin alındı teyidi,C1,INTERNAL
+ru/mail_T01_C0_6ab3e0.eml,ru,Русский,T01,Registration status,Статус регистрации,C0,PUBLIC
+ru/mail_T02_C2_c3d658.eml,ru,Русский,T02,Employer certificate,Справка от работодателя,C2,CONFIDENTIAL
+ru/mail_T03_C2_2eddd0.eml,ru,Русский,T03,Benefit payment,Выплата пособия,C2,CONFIDENTIAL
+ru/mail_T04_C2_74a908.eml,ru,Русский,T04,Benefit calculation,Расчёт пособия,C2,CONFIDENTIAL
+ru/mail_T05_C2_a39f35.eml,ru,Русский,T05,Job-search activities,Поиск работы,C2,CONFIDENTIAL
+ru/mail_T06_C2_78a3c7.eml,ru,Русский,T06,Counselling appointment,Консультационная встреча,C2,CONFIDENTIAL
+ru/mail_T07_C2_18a6e0.eml,ru,Русский,T07,Appeal against suspension,Обжалование приостановки,C2,CONFIDENTIAL
+ru/mail_T08_C3_272fe3.eml,ru,Русский,T08,Medical certificate,Медицинская справка,C3,SECRET
+ru/mail_T09_C2_27008d.eml,ru,Русский,T09,Change of address,Смена адреса,C2,CONFIDENTIAL
+ru/mail_T10_C3_cc2785.eml,ru,Русский,T10,Bank details,Банковские реквизиты,C3,SECRET
+ru/mail_T11_C2_c07c1f.eml,ru,Русский,T11,Interim earnings,Промежуточный заработок,C2,CONFIDENTIAL
+ru/mail_T12_C1_da3566.eml,ru,Русский,T12,Short-time work,Сокращённое рабочее время,C1,INTERNAL
+ru/mail_T13_C2_837a67.eml,ru,Русский,T13,Missing documents,Недостающие документы,C2,CONFIDENTIAL
+ru/mail_T14_C1_ea7bd1.eml,ru,Русский,T14,Portal access,Доступ к порталу,C1,INTERNAL
+ru/mail_T15_C2_659747.eml,ru,Русский,T15,Absence abroad,Отсутствие за границей,C2,CONFIDENTIAL
+ru/mail_T16_C0_b0ce93.eml,ru,Русский,T16,Training course,Учебный курс,C0,PUBLIC
+ru/mail_T17_C2_eaa266.eml,ru,Русский,T17,Job interview,Собеседование,C2,CONFIDENTIAL
+ru/mail_T18_C2_11d584.eml,ru,Русский,T18,Insolvency compensation,Компенсация при неплатёжеспособности,C2,CONFIDENTIAL
+ru/mail_T19_C2_0397f0.eml,ru,Русский,T19,Tax certificate,Налоговая справка,C2,CONFIDENTIAL
+ru/mail_T20_C2_482e3b.eml,ru,Русский,T20,Duplicate payment,Повторный платёж,C2,CONFIDENTIAL
+ru/mail_T21_C2_f25c96.eml,ru,Русский,T21,New employment,Новая работа,C2,CONFIDENTIAL
+ru/mail_T22_C2_3b4809.eml,ru,Русский,T22,Childcare arrangements,Уход за ребёнком,C2,CONFIDENTIAL
+ru/mail_T23_C2_1aa3c4.eml,ru,Русский,T23,Deadline extension,Продление срока,C2,CONFIDENTIAL
+ru/mail_T24_C2_f32b81.eml,ru,Русский,T24,Job application rejection,Отказ по заявлению о работе,C2,CONFIDENTIAL
+ru/mail_T25_C2_5f24aa.eml,ru,Русский,T25,Self-employment,Самозанятость,C2,CONFIDENTIAL
+ru/mail_T26_C1_f1fe4b.eml,ru,Русский,T26,Attachment receipt,Подтверждение вложений,C1,INTERNAL
+uk/mail_T01_C0_fe1123.eml,uk,Українська,T01,Registration status,Статус реєстрації,C0,PUBLIC
+uk/mail_T02_C2_ee933c.eml,uk,Українська,T02,Employer certificate,Довідка від роботодавця,C2,CONFIDENTIAL
+uk/mail_T03_C2_a542ab.eml,uk,Українська,T03,Benefit payment,Виплата допомоги,C2,CONFIDENTIAL
+uk/mail_T04_C2_b6b370.eml,uk,Українська,T04,Benefit calculation,Розрахунок допомоги,C2,CONFIDENTIAL
+uk/mail_T05_C2_415c20.eml,uk,Українська,T05,Job-search activities,Пошук роботи,C2,CONFIDENTIAL
+uk/mail_T06_C2_cce406.eml,uk,Українська,T06,Counselling appointment,Консультаційна зустріч,C2,CONFIDENTIAL
+uk/mail_T07_C2_ab15d2.eml,uk,Українська,T07,Appeal against suspension,Оскарження призупинення,C2,CONFIDENTIAL
+uk/mail_T08_C3_ec36ae.eml,uk,Українська,T08,Medical certificate,Медична довідка,C3,SECRET
+uk/mail_T09_C2_2bc26a.eml,uk,Українська,T09,Change of address,Зміна адреси,C2,CONFIDENTIAL
+uk/mail_T10_C3_bd4bee.eml,uk,Українська,T10,Bank details,Банківські реквізити,C3,SECRET
+uk/mail_T11_C2_677401.eml,uk,Українська,T11,Interim earnings,Проміжний заробіток,C2,CONFIDENTIAL
+uk/mail_T12_C1_15af26.eml,uk,Українська,T12,Short-time work,Скорочений робочий час,C1,INTERNAL
+uk/mail_T13_C2_3be3bb.eml,uk,Українська,T13,Missing documents,Відсутні документи,C2,CONFIDENTIAL
+uk/mail_T14_C1_0bb924.eml,uk,Українська,T14,Portal access,Доступ до порталу,C1,INTERNAL
+uk/mail_T15_C2_1cfbbe.eml,uk,Українська,T15,Absence abroad,Відсутність за кордоном,C2,CONFIDENTIAL
+uk/mail_T16_C0_dc9bda.eml,uk,Українська,T16,Training course,Навчальний курс,C0,PUBLIC
+uk/mail_T17_C2_faf012.eml,uk,Українська,T17,Job interview,Співбесіда,C2,CONFIDENTIAL
+uk/mail_T18_C2_2d69bb.eml,uk,Українська,T18,Insolvency compensation,Компенсація у разі неплатоспроможності,C2,CONFIDENTIAL
+uk/mail_T19_C2_a5ff0d.eml,uk,Українська,T19,Tax certificate,Податкова довідка,C2,CONFIDENTIAL
+uk/mail_T20_C2_21fef1.eml,uk,Українська,T20,Duplicate payment,Подвійна виплата,C2,CONFIDENTIAL
+uk/mail_T21_C2_f72ff0.eml,uk,Українська,T21,New employment,Нова робота,C2,CONFIDENTIAL
+uk/mail_T22_C2_d4dd8c.eml,uk,Українська,T22,Childcare arrangements,Догляд за дитиною,C2,CONFIDENTIAL
+uk/mail_T23_C2_efd13b.eml,uk,Українська,T23,Deadline extension,Продовження строку,C2,CONFIDENTIAL
+uk/mail_T24_C2_d9cf81.eml,uk,Українська,T24,Job application rejection,Відмова за заявою на роботу,C2,CONFIDENTIAL
+uk/mail_T25_C2_747e46.eml,uk,Українська,T25,Self-employment,Самозайнятість,C2,CONFIDENTIAL
+uk/mail_T26_C1_bd15f3.eml,uk,Українська,T26,Attachment receipt,Підтвердження вкладень,C1,INTERNAL
+ar/mail_T01_C0_78ab6b.eml,ar,العربية,T01,Registration status,حالة التسجيل,C0,PUBLIC
+ar/mail_T02_C2_a2c049.eml,ar,العربية,T02,Employer certificate,شهادة صاحب العمل,C2,CONFIDENTIAL
+ar/mail_T03_C2_b13898.eml,ar,العربية,T03,Benefit payment,صرف الإعانة,C2,CONFIDENTIAL
+ar/mail_T04_C2_9b7790.eml,ar,العربية,T04,Benefit calculation,حساب الإعانة,C2,CONFIDENTIAL
+ar/mail_T05_C2_05bf42.eml,ar,العربية,T05,Job-search activities,أنشطة البحث عن عمل,C2,CONFIDENTIAL
+ar/mail_T06_C2_ac539c.eml,ar,العربية,T06,Counselling appointment,موعد الاستشارة,C2,CONFIDENTIAL
+ar/mail_T07_C2_b64e69.eml,ar,العربية,T07,Appeal against suspension,اعتراض على الإيقاف,C2,CONFIDENTIAL
+ar/mail_T08_C3_0e5058.eml,ar,العربية,T08,Medical certificate,شهادة طبية,C3,SECRET
+ar/mail_T09_C2_23388c.eml,ar,العربية,T09,Change of address,تغيير العنوان,C2,CONFIDENTIAL
+ar/mail_T10_C3_ca55c5.eml,ar,العربية,T10,Bank details,البيانات المصرفية,C3,SECRET
+ar/mail_T11_C2_1907d8.eml,ar,العربية,T11,Interim earnings,دخل مؤقت,C2,CONFIDENTIAL
+ar/mail_T12_C1_6ae322.eml,ar,العربية,T12,Short-time work,العمل بدوام مختصر,C1,INTERNAL
+ar/mail_T13_C2_6170d6.eml,ar,العربية,T13,Missing documents,مستندات ناقصة,C2,CONFIDENTIAL
+ar/mail_T14_C1_ee6b50.eml,ar,العربية,T14,Portal access,الدخول إلى البوابة,C1,INTERNAL
+ar/mail_T15_C2_c9a9ff.eml,ar,العربية,T15,Absence abroad,غياب خارج البلاد,C2,CONFIDENTIAL
+ar/mail_T16_C0_f78a74.eml,ar,العربية,T16,Training course,دورة تدريبية,C0,PUBLIC
+ar/mail_T17_C2_2c4576.eml,ar,العربية,T17,Job interview,مقابلة عمل,C2,CONFIDENTIAL
+ar/mail_T18_C2_ae5855.eml,ar,العربية,T18,Insolvency compensation,تعويض الإعسار,C2,CONFIDENTIAL
+ar/mail_T19_C2_69829f.eml,ar,العربية,T19,Tax certificate,شهادة ضريبية,C2,CONFIDENTIAL
+ar/mail_T20_C2_335315.eml,ar,العربية,T20,Duplicate payment,دفعة مكررة,C2,CONFIDENTIAL
+ar/mail_T21_C2_22ae8e.eml,ar,العربية,T21,New employment,وظيفة جديدة,C2,CONFIDENTIAL
+ar/mail_T22_C2_3fbfe0.eml,ar,العربية,T22,Childcare arrangements,رعاية الأطفال,C2,CONFIDENTIAL
+ar/mail_T23_C2_f97bfd.eml,ar,العربية,T23,Deadline extension,تمديد المهلة,C2,CONFIDENTIAL
+ar/mail_T24_C2_87b6e4.eml,ar,العربية,T24,Job application rejection,رفض طلب وظيفة,C2,CONFIDENTIAL
+ar/mail_T25_C2_93b023.eml,ar,العربية,T25,Self-employment,عمل مستقل,C2,CONFIDENTIAL
+ar/mail_T26_C1_81db6d.eml,ar,العربية,T26,Attachment receipt,تأكيد استلام المرفقات,C1,INTERNAL
+he/mail_T01_C0_1be5e8.eml,he,עברית,T01,Registration status,סטטוס הרשמה,C0,PUBLIC
+he/mail_T02_C2_d248e3.eml,he,עברית,T02,Employer certificate,אישור מעסיק,C2,CONFIDENTIAL
+he/mail_T03_C2_f345e9.eml,he,עברית,T03,Benefit payment,תשלום קצבה,C2,CONFIDENTIAL
+he/mail_T04_C2_da08cc.eml,he,עברית,T04,Benefit calculation,חישוב קצבה,C2,CONFIDENTIAL
+he/mail_T05_C2_70e056.eml,he,עברית,T05,Job-search activities,פעולות חיפוש עבודה,C2,CONFIDENTIAL
+he/mail_T06_C2_d51570.eml,he,עברית,T06,Counselling appointment,פגישת ייעוץ,C2,CONFIDENTIAL
+he/mail_T07_C2_4e2730.eml,he,עברית,T07,Appeal against suspension,ערעור על השעיה,C2,CONFIDENTIAL
+he/mail_T08_C3_f6d5e7.eml,he,עברית,T08,Medical certificate,אישור רפואי,C3,SECRET
+he/mail_T09_C2_276f34.eml,he,עברית,T09,Change of address,שינוי כתובת,C2,CONFIDENTIAL
+he/mail_T10_C3_ad6f0c.eml,he,עברית,T10,Bank details,פרטי חשבון בנק,C3,SECRET
+he/mail_T11_C2_9761c4.eml,he,עברית,T11,Interim earnings,הכנסה זמנית,C2,CONFIDENTIAL
+he/mail_T12_C1_9e49a5.eml,he,עברית,T12,Short-time work,עבודה בהיקף מצומצם,C1,INTERNAL
+he/mail_T13_C2_f7f3e7.eml,he,עברית,T13,Missing documents,מסמכים חסרים,C2,CONFIDENTIAL
+he/mail_T14_C1_0efe84.eml,he,עברית,T14,Portal access,גישה לפורטל,C1,INTERNAL
+he/mail_T15_C2_b1a3d8.eml,he,עברית,T15,Absence abroad,היעדרות בחו״ל,C2,CONFIDENTIAL
+he/mail_T16_C0_f03f33.eml,he,עברית,T16,Training course,קורס הכשרה,C0,PUBLIC
+he/mail_T17_C2_b21a52.eml,he,עברית,T17,Job interview,ראיון עבודה,C2,CONFIDENTIAL
+he/mail_T18_C2_c1ae9c.eml,he,עברית,T18,Insolvency compensation,פיצוי בגין חדלות פירעון,C2,CONFIDENTIAL
+he/mail_T19_C2_851f46.eml,he,עברית,T19,Tax certificate,אישור מס,C2,CONFIDENTIAL
+he/mail_T20_C2_47511d.eml,he,עברית,T20,Duplicate payment,תשלום כפול,C2,CONFIDENTIAL
+he/mail_T21_C2_d567d8.eml,he,עברית,T21,New employment,עבודה חדשה,C2,CONFIDENTIAL
+he/mail_T22_C2_76020d.eml,he,עברית,T22,Childcare arrangements,סידורי טיפול בילדים,C2,CONFIDENTIAL
+he/mail_T23_C2_efe0b8.eml,he,עברית,T23,Deadline extension,הארכת מועד,C2,CONFIDENTIAL
+he/mail_T24_C2_b45d62.eml,he,עברית,T24,Job application rejection,דחיית מועמדות לעבודה,C2,CONFIDENTIAL
+he/mail_T25_C2_1f45d4.eml,he,עברית,T25,Self-employment,עבודה עצמאית,C2,CONFIDENTIAL
+he/mail_T26_C1_f8e83a.eml,he,עברית,T26,Attachment receipt,אישור קבלת קבצים מצורפים,C1,INTERNAL
+fa/mail_T01_C0_be9330.eml,fa,فارسی,T01,Registration status,وضعیت ثبت‌نام,C0,PUBLIC
+fa/mail_T02_C2_0ac499.eml,fa,فارسی,T02,Employer certificate,گواهی کارفرما,C2,CONFIDENTIAL
+fa/mail_T03_C2_2d4830.eml,fa,فارسی,T03,Benefit payment,پرداخت مزایا,C2,CONFIDENTIAL
+fa/mail_T04_C2_988d84.eml,fa,فارسی,T04,Benefit calculation,محاسبه مزایا,C2,CONFIDENTIAL
+fa/mail_T05_C2_4dd9d7.eml,fa,فارسی,T05,Job-search activities,فعالیت‌های جست‌وجوی کار,C2,CONFIDENTIAL
+fa/mail_T06_C2_0c5b09.eml,fa,فارسی,T06,Counselling appointment,وقت مشاوره,C2,CONFIDENTIAL
+fa/mail_T07_C2_4e837a.eml,fa,فارسی,T07,Appeal against suspension,اعتراض به تعلیق,C2,CONFIDENTIAL
+fa/mail_T08_C3_bd8699.eml,fa,فارسی,T08,Medical certificate,گواهی پزشکی,C3,SECRET
+fa/mail_T09_C2_79e082.eml,fa,فارسی,T09,Change of address,تغییر نشانی,C2,CONFIDENTIAL
+fa/mail_T10_C3_50eda9.eml,fa,فارسی,T10,Bank details,اطلاعات بانکی,C3,SECRET
+fa/mail_T11_C2_f5e9bb.eml,fa,فارسی,T11,Interim earnings,درآمد موقت,C2,CONFIDENTIAL
+fa/mail_T12_C1_9ec870.eml,fa,فارسی,T12,Short-time work,کار با ساعات کاهش‌یافته,C1,INTERNAL
+fa/mail_T13_C2_339c7c.eml,fa,فارسی,T13,Missing documents,مدارک ناقص,C2,CONFIDENTIAL
+fa/mail_T14_C1_5af4b9.eml,fa,فارسی,T14,Portal access,دسترسی به درگاه,C1,INTERNAL
+fa/mail_T15_C2_efdf36.eml,fa,فارسی,T15,Absence abroad,غیبت در خارج از کشور,C2,CONFIDENTIAL
+fa/mail_T16_C0_ec0b77.eml,fa,فارسی,T16,Training course,دوره آموزشی,C0,PUBLIC
+fa/mail_T17_C2_c7c679.eml,fa,فارسی,T17,Job interview,مصاحبه شغلی,C2,CONFIDENTIAL
+fa/mail_T18_C2_a2e15c.eml,fa,فارسی,T18,Insolvency compensation,غرامت ناتوانی مالی,C2,CONFIDENTIAL
+fa/mail_T19_C2_00335f.eml,fa,فارسی,T19,Tax certificate,گواهی مالیاتی,C2,CONFIDENTIAL
+fa/mail_T20_C2_44c536.eml,fa,فارسی,T20,Duplicate payment,پرداخت تکراری,C2,CONFIDENTIAL
+fa/mail_T21_C2_cb86c3.eml,fa,فارسی,T21,New employment,شغل جدید,C2,CONFIDENTIAL
+fa/mail_T22_C2_6343db.eml,fa,فارسی,T22,Childcare arrangements,مراقبت از کودک,C2,CONFIDENTIAL
+fa/mail_T23_C2_e8c571.eml,fa,فارسی,T23,Deadline extension,تمدید مهلت,C2,CONFIDENTIAL
+fa/mail_T24_C2_82847e.eml,fa,فارسی,T24,Job application rejection,رد درخواست شغلی,C2,CONFIDENTIAL
+fa/mail_T25_C2_af66a5.eml,fa,فارسی,T25,Self-employment,فعالیت مستقل,C2,CONFIDENTIAL
+fa/mail_T26_C1_94c0a4.eml,fa,فارسی,T26,Attachment receipt,تأیید دریافت پیوست‌ها,C1,INTERNAL
+ur/mail_T01_C0_ecd973.eml,ur,اردو,T01,Registration status,رجسٹریشن کی صورتحال,C0,PUBLIC
+ur/mail_T02_C2_3a606d.eml,ur,اردو,T02,Employer certificate,آجر کا سرٹیفکیٹ,C2,CONFIDENTIAL
+ur/mail_T03_C2_c77af8.eml,ur,اردو,T03,Benefit payment,الاؤنس کی ادائیگی,C2,CONFIDENTIAL
+ur/mail_T04_C2_2e3b8d.eml,ur,اردو,T04,Benefit calculation,الاؤنس کا حساب,C2,CONFIDENTIAL
+ur/mail_T05_C2_ff7aa5.eml,ur,اردو,T05,Job-search activities,ملازمت کی تلاش کی سرگرمیاں,C2,CONFIDENTIAL
+ur/mail_T06_C2_8f7b79.eml,ur,اردو,T06,Counselling appointment,مشاورتی ملاقات,C2,CONFIDENTIAL
+ur/mail_T07_C2_bf18e8.eml,ur,اردو,T07,Appeal against suspension,معطلی کے خلاف اپیل,C2,CONFIDENTIAL
+ur/mail_T08_C3_0d5f2e.eml,ur,اردو,T08,Medical certificate,طبی سرٹیفکیٹ,C3,SECRET
+ur/mail_T09_C2_250372.eml,ur,اردو,T09,Change of address,پتے کی تبدیلی,C2,CONFIDENTIAL
+ur/mail_T10_C3_19d1cd.eml,ur,اردو,T10,Bank details,بینک کی تفصیلات,C3,SECRET
+ur/mail_T11_C2_5bd8d2.eml,ur,اردو,T11,Interim earnings,عبوری آمدنی,C2,CONFIDENTIAL
+ur/mail_T12_C1_fdf941.eml,ur,اردو,T12,Short-time work,کم اوقاتِ کار,C1,INTERNAL
+ur/mail_T13_C2_ffb061.eml,ur,اردو,T13,Missing documents,غائب دستاویزات,C2,CONFIDENTIAL
+ur/mail_T14_C1_55df51.eml,ur,اردو,T14,Portal access,پورٹل تک رسائی,C1,INTERNAL
+ur/mail_T15_C2_0aeca1.eml,ur,اردو,T15,Absence abroad,بیرونِ ملک غیرحاضری,C2,CONFIDENTIAL
+ur/mail_T16_C0_125c96.eml,ur,اردو,T16,Training course,تربیتی کورس,C0,PUBLIC
+ur/mail_T17_C2_87089d.eml,ur,اردو,T17,Job interview,ملازمت کا انٹرویو,C2,CONFIDENTIAL
+ur/mail_T18_C2_ae5de5.eml,ur,اردو,T18,Insolvency compensation,دیوالیہ پن کا معاوضہ,C2,CONFIDENTIAL
+ur/mail_T19_C2_728c32.eml,ur,اردو,T19,Tax certificate,ٹیکس سرٹیفکیٹ,C2,CONFIDENTIAL
+ur/mail_T20_C2_736254.eml,ur,اردو,T20,Duplicate payment,دہری ادائیگی,C2,CONFIDENTIAL
+ur/mail_T21_C2_0ac219.eml,ur,اردو,T21,New employment,نئی ملازمت,C2,CONFIDENTIAL
+ur/mail_T22_C2_2a2ea7.eml,ur,اردو,T22,Childcare arrangements,بچوں کی دیکھ بھال,C2,CONFIDENTIAL
+ur/mail_T23_C2_1fbd1c.eml,ur,اردو,T23,Deadline extension,مدت میں توسیع,C2,CONFIDENTIAL
+ur/mail_T24_C2_73b4eb.eml,ur,اردو,T24,Job application rejection,ملازمت کی درخواست مسترد,C2,CONFIDENTIAL
+ur/mail_T25_C2_eef3c7.eml,ur,اردو,T25,Self-employment,ذاتی کاروبار,C2,CONFIDENTIAL
+ur/mail_T26_C1_012f16.eml,ur,اردو,T26,Attachment receipt,منسلک فائلوں کی وصولی کی تصدیق,C1,INTERNAL
+hi/mail_T01_C0_44b30f.eml,hi,हिन्दी,T01,Registration status,पंजीकरण की स्थिति,C0,PUBLIC
+hi/mail_T02_C2_91c3d5.eml,hi,हिन्दी,T02,Employer certificate,नियोक्ता प्रमाणपत्र,C2,CONFIDENTIAL
+hi/mail_T03_C2_04c0c5.eml,hi,हिन्दी,T03,Benefit payment,लाभ भुगतान,C2,CONFIDENTIAL
+hi/mail_T04_C2_581ccc.eml,hi,हिन्दी,T04,Benefit calculation,लाभ की गणना,C2,CONFIDENTIAL
+hi/mail_T05_C2_3b6254.eml,hi,हिन्दी,T05,Job-search activities,नौकरी खोज गतिविधियाँ,C2,CONFIDENTIAL
+hi/mail_T06_C2_09d57a.eml,hi,हिन्दी,T06,Counselling appointment,परामर्श मुलाक़ात,C2,CONFIDENTIAL
+hi/mail_T07_C2_dfd356.eml,hi,हिन्दी,T07,Appeal against suspension,निलंबन के विरुद्ध अपील,C2,CONFIDENTIAL
+hi/mail_T08_C3_44e454.eml,hi,हिन्दी,T08,Medical certificate,चिकित्सा प्रमाणपत्र,C3,SECRET
+hi/mail_T09_C2_1f2655.eml,hi,हिन्दी,T09,Change of address,पता बदलना,C2,CONFIDENTIAL
+hi/mail_T10_C3_9b9d70.eml,hi,हिन्दी,T10,Bank details,बैंक विवरण,C3,SECRET
+hi/mail_T11_C2_3b4fd0.eml,hi,हिन्दी,T11,Interim earnings,अंतरिम आय,C2,CONFIDENTIAL
+hi/mail_T12_C1_3dd7de.eml,hi,हिन्दी,T12,Short-time work,कम समय का काम,C1,INTERNAL
+hi/mail_T13_C2_0cc8bf.eml,hi,हिन्दी,T13,Missing documents,गुम दस्तावेज़,C2,CONFIDENTIAL
+hi/mail_T14_C1_c4c3f8.eml,hi,हिन्दी,T14,Portal access,पोर्टल तक पहुँच,C1,INTERNAL
+hi/mail_T15_C2_74c104.eml,hi,हिन्दी,T15,Absence abroad,विदेश में अनुपस्थिति,C2,CONFIDENTIAL
+hi/mail_T16_C0_3bf4af.eml,hi,हिन्दी,T16,Training course,प्रशिक्षण पाठ्यक्रम,C0,PUBLIC
+hi/mail_T17_C2_b9d76b.eml,hi,हिन्दी,T17,Job interview,नौकरी का साक्षात्कार,C2,CONFIDENTIAL
+hi/mail_T18_C2_1fd344.eml,hi,हिन्दी,T18,Insolvency compensation,दिवालियापन मुआवज़ा,C2,CONFIDENTIAL
+hi/mail_T19_C2_a0dd4e.eml,hi,हिन्दी,T19,Tax certificate,कर प्रमाणपत्र,C2,CONFIDENTIAL
+hi/mail_T20_C2_5fdb45.eml,hi,हिन्दी,T20,Duplicate payment,दोहरा भुगतान,C2,CONFIDENTIAL
+hi/mail_T21_C2_e14bd2.eml,hi,हिन्दी,T21,New employment,नई नौकरी,C2,CONFIDENTIAL
+hi/mail_T22_C2_8c4495.eml,hi,हिन्दी,T22,Childcare arrangements,बच्चों की देखभाल,C2,CONFIDENTIAL
+hi/mail_T23_C2_ad9d5a.eml,hi,हिन्दी,T23,Deadline extension,समय-सीमा बढ़ाना,C2,CONFIDENTIAL
+hi/mail_T24_C2_593d43.eml,hi,हिन्दी,T24,Job application rejection,नौकरी आवेदन अस्वीकृत,C2,CONFIDENTIAL
+hi/mail_T25_C2_9d775c.eml,hi,हिन्दी,T25,Self-employment,स्वरोज़गार,C2,CONFIDENTIAL
+hi/mail_T26_C1_f50329.eml,hi,हिन्दी,T26,Attachment receipt,संलग्नकों की प्राप्ति की पुष्टि,C1,INTERNAL
+bn/mail_T01_C0_c34966.eml,bn,বাংলা,T01,Registration status,নিবন্ধনের অবস্থা,C0,PUBLIC
+bn/mail_T02_C2_710c17.eml,bn,বাংলা,T02,Employer certificate,নিয়োগকর্তার সনদ,C2,CONFIDENTIAL
+bn/mail_T03_C2_c9c36d.eml,bn,বাংলা,T03,Benefit payment,ভাতার অর্থপ্রদান,C2,CONFIDENTIAL
+bn/mail_T04_C2_a4a5ef.eml,bn,বাংলা,T04,Benefit calculation,ভাতা গণনা,C2,CONFIDENTIAL
+bn/mail_T05_C2_1dd9dd.eml,bn,বাংলা,T05,Job-search activities,চাকরি খোঁজার কার্যক্রম,C2,CONFIDENTIAL
+bn/mail_T06_C2_e79a20.eml,bn,বাংলা,T06,Counselling appointment,পরামর্শের সাক্ষাৎ,C2,CONFIDENTIAL
+bn/mail_T07_C2_d164f0.eml,bn,বাংলা,T07,Appeal against suspension,স্থগিতাদেশের বিরুদ্ধে আপিল,C2,CONFIDENTIAL
+bn/mail_T08_C3_355ed4.eml,bn,বাংলা,T08,Medical certificate,চিকিৎসা সনদ,C3,SECRET
+bn/mail_T09_C2_0da857.eml,bn,বাংলা,T09,Change of address,ঠিকানা পরিবর্তন,C2,CONFIDENTIAL
+bn/mail_T10_C3_5f4598.eml,bn,বাংলা,T10,Bank details,ব্যাংকের তথ্য,C3,SECRET
+bn/mail_T11_C2_2f6b6b.eml,bn,বাংলা,T11,Interim earnings,অন্তর্বর্তী আয়,C2,CONFIDENTIAL
+bn/mail_T12_C1_ad6e1f.eml,bn,বাংলা,T12,Short-time work,স্বল্প সময়ের কাজ,C1,INTERNAL
+bn/mail_T13_C2_2646eb.eml,bn,বাংলা,T13,Missing documents,অনুপস্থিত নথি,C2,CONFIDENTIAL
+bn/mail_T14_C1_6235b2.eml,bn,বাংলা,T14,Portal access,পোর্টালে প্রবেশ,C1,INTERNAL
+bn/mail_T15_C2_41cfd1.eml,bn,বাংলা,T15,Absence abroad,বিদেশে অনুপস্থিতি,C2,CONFIDENTIAL
+bn/mail_T16_C0_42ac0c.eml,bn,বাংলা,T16,Training course,প্রশিক্ষণ কোর্স,C0,PUBLIC
+bn/mail_T17_C2_8a08eb.eml,bn,বাংলা,T17,Job interview,চাকরির সাক্ষাৎকার,C2,CONFIDENTIAL
+bn/mail_T18_C2_f9245d.eml,bn,বাংলা,T18,Insolvency compensation,দেউলিয়া ক্ষতিপূরণ,C2,CONFIDENTIAL
+bn/mail_T19_C2_42fe75.eml,bn,বাংলা,T19,Tax certificate,কর সনদ,C2,CONFIDENTIAL
+bn/mail_T20_C2_dd405e.eml,bn,বাংলা,T20,Duplicate payment,দ্বৈত অর্থপ্রদান,C2,CONFIDENTIAL
+bn/mail_T21_C2_10a763.eml,bn,বাংলা,T21,New employment,নতুন চাকরি,C2,CONFIDENTIAL
+bn/mail_T22_C2_da51d7.eml,bn,বাংলা,T22,Childcare arrangements,শিশুর যত্ন,C2,CONFIDENTIAL
+bn/mail_T23_C2_1ca253.eml,bn,বাংলা,T23,Deadline extension,সময়সীমা বৃদ্ধি,C2,CONFIDENTIAL
+bn/mail_T24_C2_7996ea.eml,bn,বাংলা,T24,Job application rejection,চাকরির আবেদন প্রত্যাখ্যান,C2,CONFIDENTIAL
+bn/mail_T25_C2_96ed97.eml,bn,বাংলা,T25,Self-employment,স্বনিয়োজিত কাজ,C2,CONFIDENTIAL
+bn/mail_T26_C1_5f0b64.eml,bn,বাংলা,T26,Attachment receipt,সংযুক্তি পাওয়ার নিশ্চয়তা,C1,INTERNAL
+ta/mail_T01_C0_2111cf.eml,ta,தமிழ்,T01,Registration status,பதிவின் நிலை,C0,PUBLIC
+ta/mail_T02_C2_d912a5.eml,ta,தமிழ்,T02,Employer certificate,முதலாளியின் சான்றிதழ்,C2,CONFIDENTIAL
+ta/mail_T03_C2_109251.eml,ta,தமிழ்,T03,Benefit payment,பயன்தொகை வழங்கல்,C2,CONFIDENTIAL
+ta/mail_T04_C2_7c68a8.eml,ta,தமிழ்,T04,Benefit calculation,பயன்தொகை கணக்கீடு,C2,CONFIDENTIAL
+ta/mail_T05_C2_2dce17.eml,ta,தமிழ்,T05,Job-search activities,வேலை தேடும் நடவடிக்கைகள்,C2,CONFIDENTIAL
+ta/mail_T06_C2_568ceb.eml,ta,தமிழ்,T06,Counselling appointment,ஆலோசனை சந்திப்பு,C2,CONFIDENTIAL
+ta/mail_T07_C2_90b61e.eml,ta,தமிழ்,T07,Appeal against suspension,இடைநீக்கத்திற்கு எதிரான மேல்முறையீடு,C2,CONFIDENTIAL
+ta/mail_T08_C3_5b1336.eml,ta,தமிழ்,T08,Medical certificate,மருத்துவச் சான்றிதழ்,C3,SECRET
+ta/mail_T09_C2_3e3b1d.eml,ta,தமிழ்,T09,Change of address,முகவரி மாற்றம்,C2,CONFIDENTIAL
+ta/mail_T10_C3_9aa09e.eml,ta,தமிழ்,T10,Bank details,வங்கி விவரங்கள்,C3,SECRET
+ta/mail_T11_C2_e772cf.eml,ta,தமிழ்,T11,Interim earnings,இடைக்கால வருமானம்,C2,CONFIDENTIAL
+ta/mail_T12_C1_e2e9ef.eml,ta,தமிழ்,T12,Short-time work,குறைக்கப்பட்ட வேலை நேரம்,C1,INTERNAL
+ta/mail_T13_C2_cf6aff.eml,ta,தமிழ்,T13,Missing documents,காணாமல் போன ஆவணங்கள்,C2,CONFIDENTIAL
+ta/mail_T14_C1_6e9774.eml,ta,தமிழ்,T14,Portal access,இணையவாயில் அணுகல்,C1,INTERNAL
+ta/mail_T15_C2_837cb5.eml,ta,தமிழ்,T15,Absence abroad,வெளிநாட்டில் இல்லாமை,C2,CONFIDENTIAL
+ta/mail_T16_C0_d11077.eml,ta,தமிழ்,T16,Training course,பயிற்சி வகுப்பு,C0,PUBLIC
+ta/mail_T17_C2_fb6319.eml,ta,தமிழ்,T17,Job interview,வேலை நேர்காணல்,C2,CONFIDENTIAL
+ta/mail_T18_C2_a2a9d4.eml,ta,தமிழ்,T18,Insolvency compensation,திவால் இழப்பீடு,C2,CONFIDENTIAL
+ta/mail_T19_C2_2a6283.eml,ta,தமிழ்,T19,Tax certificate,வரி சான்றிதழ்,C2,CONFIDENTIAL
+ta/mail_T20_C2_726646.eml,ta,தமிழ்,T20,Duplicate payment,இரட்டை கட்டணம்,C2,CONFIDENTIAL
+ta/mail_T21_C2_18e737.eml,ta,தமிழ்,T21,New employment,புதிய வேலை,C2,CONFIDENTIAL
+ta/mail_T22_C2_d37505.eml,ta,தமிழ்,T22,Childcare arrangements,குழந்தை பராமரிப்பு,C2,CONFIDENTIAL
+ta/mail_T23_C2_8b3ed6.eml,ta,தமிழ்,T23,Deadline extension,காலக்கெடு நீட்டிப்பு,C2,CONFIDENTIAL
+ta/mail_T24_C2_201ded.eml,ta,தமிழ்,T24,Job application rejection,வேலை விண்ணப்ப நிராகரிப்பு,C2,CONFIDENTIAL
+ta/mail_T25_C2_85a705.eml,ta,தமிழ்,T25,Self-employment,சுயதொழில்,C2,CONFIDENTIAL
+ta/mail_T26_C1_a0154b.eml,ta,தமிழ்,T26,Attachment receipt,இணைப்புகள் கிடைத்ததற்கான உறுதி,C1,INTERNAL
+te/mail_T01_C0_f3e3ef.eml,te,తెలుగు,T01,Registration status,నమోదు స్థితి,C0,PUBLIC
+te/mail_T02_C2_d03b7e.eml,te,తెలుగు,T02,Employer certificate,యజమాని ధృవీకరణ పత్రం,C2,CONFIDENTIAL
+te/mail_T03_C2_6cb028.eml,te,తెలుగు,T03,Benefit payment,భత్యం చెల్లింపు,C2,CONFIDENTIAL
+te/mail_T04_C2_1b62fa.eml,te,తెలుగు,T04,Benefit calculation,భత్యం లెక్కింపు,C2,CONFIDENTIAL
+te/mail_T05_C2_be0993.eml,te,తెలుగు,T05,Job-search activities,ఉద్యోగ అన్వేషణ కార్యకలాపాలు,C2,CONFIDENTIAL
+te/mail_T06_C2_4f0b6d.eml,te,తెలుగు,T06,Counselling appointment,సలహా సమావేశం,C2,CONFIDENTIAL
+te/mail_T07_C2_fc8983.eml,te,తెలుగు,T07,Appeal against suspension,నిలుపుదలపై అప్పీల్,C2,CONFIDENTIAL
+te/mail_T08_C3_7f8daa.eml,te,తెలుగు,T08,Medical certificate,వైద్య ధృవీకరణ పత్రం,C3,SECRET
+te/mail_T09_C2_d3b1b3.eml,te,తెలుగు,T09,Change of address,చిరునామా మార్పు,C2,CONFIDENTIAL
+te/mail_T10_C3_0ec611.eml,te,తెలుగు,T10,Bank details,బ్యాంకు వివరాలు,C3,SECRET
+te/mail_T11_C2_c4ae26.eml,te,తెలుగు,T11,Interim earnings,మధ్యంతర ఆదాయం,C2,CONFIDENTIAL
+te/mail_T12_C1_c94b27.eml,te,తెలుగు,T12,Short-time work,తక్కువ పని సమయం,C1,INTERNAL
+te/mail_T13_C2_682d37.eml,te,తెలుగు,T13,Missing documents,లేని పత్రాలు,C2,CONFIDENTIAL
+te/mail_T14_C1_e22c17.eml,te,తెలుగు,T14,Portal access,పోర్టల్ ప్రవేశం,C1,INTERNAL
+te/mail_T15_C2_86fcd0.eml,te,తెలుగు,T15,Absence abroad,విదేశీ గైర్హాజరు,C2,CONFIDENTIAL
+te/mail_T16_C0_a0bf80.eml,te,తెలుగు,T16,Training course,శిక్షణ కోర్సు,C0,PUBLIC
+te/mail_T17_C2_97d907.eml,te,తెలుగు,T17,Job interview,ఉద్యోగ ఇంటర్వ్యూ,C2,CONFIDENTIAL
+te/mail_T18_C2_c7402f.eml,te,తెలుగు,T18,Insolvency compensation,దివాలా పరిహారం,C2,CONFIDENTIAL
+te/mail_T19_C2_389503.eml,te,తెలుగు,T19,Tax certificate,పన్ను ధృవీకరణ పత్రం,C2,CONFIDENTIAL
+te/mail_T20_C2_a5825a.eml,te,తెలుగు,T20,Duplicate payment,రెండుసార్లు చెల్లింపు,C2,CONFIDENTIAL
+te/mail_T21_C2_33a6e7.eml,te,తెలుగు,T21,New employment,కొత్త ఉద్యోగం,C2,CONFIDENTIAL
+te/mail_T22_C2_982f1c.eml,te,తెలుగు,T22,Childcare arrangements,పిల్లల సంరక్షణ,C2,CONFIDENTIAL
+te/mail_T23_C2_242a57.eml,te,తెలుగు,T23,Deadline extension,గడువు పొడిగింపు,C2,CONFIDENTIAL
+te/mail_T24_C2_60fd10.eml,te,తెలుగు,T24,Job application rejection,ఉద్యోగ దరఖాస్తు తిరస్కరణ,C2,CONFIDENTIAL
+te/mail_T25_C2_76a9f2.eml,te,తెలుగు,T25,Self-employment,స్వయం ఉపాధి,C2,CONFIDENTIAL
+te/mail_T26_C1_4a74e8.eml,te,తెలుగు,T26,Attachment receipt,జోడింపుల స్వీకరణ నిర్ధారణ,C1,INTERNAL
+th/mail_T01_C0_f6322a.eml,th,ไทย,T01,Registration status,สถานะการลงทะเบียน,C0,PUBLIC
+th/mail_T02_C2_8f1881.eml,th,ไทย,T02,Employer certificate,หนังสือรับรองจากนายจ้าง,C2,CONFIDENTIAL
+th/mail_T03_C2_e35dd4.eml,th,ไทย,T03,Benefit payment,การจ่ายเงินช่วยเหลือ,C2,CONFIDENTIAL
+th/mail_T04_C2_c80506.eml,th,ไทย,T04,Benefit calculation,การคำนวณเงินช่วยเหลือ,C2,CONFIDENTIAL
+th/mail_T05_C2_f57269.eml,th,ไทย,T05,Job-search activities,กิจกรรมการหางาน,C2,CONFIDENTIAL
+th/mail_T06_C2_918abf.eml,th,ไทย,T06,Counselling appointment,นัดหมายให้คำปรึกษา,C2,CONFIDENTIAL
+th/mail_T07_C2_ff0b54.eml,th,ไทย,T07,Appeal against suspension,อุทธรณ์การระงับสิทธิ,C2,CONFIDENTIAL
+th/mail_T08_C3_0fc546.eml,th,ไทย,T08,Medical certificate,ใบรับรองแพทย์,C3,SECRET
+th/mail_T09_C2_8caa0d.eml,th,ไทย,T09,Change of address,เปลี่ยนที่อยู่,C2,CONFIDENTIAL
+th/mail_T10_C3_fa5539.eml,th,ไทย,T10,Bank details,ข้อมูลธนาคาร,C3,SECRET
+th/mail_T11_C2_17d948.eml,th,ไทย,T11,Interim earnings,รายได้ระหว่างรับสิทธิ,C2,CONFIDENTIAL
+th/mail_T12_C1_e27c58.eml,th,ไทย,T12,Short-time work,การทำงานระยะสั้น,C1,INTERNAL
+th/mail_T13_C2_25eb2e.eml,th,ไทย,T13,Missing documents,เอกสารที่ขาด,C2,CONFIDENTIAL
+th/mail_T14_C1_0cb0ed.eml,th,ไทย,T14,Portal access,การเข้าใช้พอร์ทัล,C1,INTERNAL
+th/mail_T15_C2_f82c42.eml,th,ไทย,T15,Absence abroad,การไม่อยู่ในประเทศ,C2,CONFIDENTIAL
+th/mail_T16_C0_563eea.eml,th,ไทย,T16,Training course,หลักสูตรฝึกอบรม,C0,PUBLIC
+th/mail_T17_C2_3a87a3.eml,th,ไทย,T17,Job interview,สัมภาษณ์งาน,C2,CONFIDENTIAL
+th/mail_T18_C2_49f27e.eml,th,ไทย,T18,Insolvency compensation,เงินชดเชยกรณีล้มละลาย,C2,CONFIDENTIAL
+th/mail_T19_C2_9fa29e.eml,th,ไทย,T19,Tax certificate,หนังสือรับรองภาษี,C2,CONFIDENTIAL
+th/mail_T20_C2_f75cab.eml,th,ไทย,T20,Duplicate payment,การจ่ายเงินซ้ำ,C2,CONFIDENTIAL
+th/mail_T21_C2_5ee6b6.eml,th,ไทย,T21,New employment,งานใหม่,C2,CONFIDENTIAL
+th/mail_T22_C2_de9719.eml,th,ไทย,T22,Childcare arrangements,การดูแลเด็ก,C2,CONFIDENTIAL
+th/mail_T23_C2_b7d2eb.eml,th,ไทย,T23,Deadline extension,ขยายกำหนดเวลา,C2,CONFIDENTIAL
+th/mail_T24_C2_5f05e6.eml,th,ไทย,T24,Job application rejection,การปฏิเสธใบสมัครงาน,C2,CONFIDENTIAL
+th/mail_T25_C2_15a994.eml,th,ไทย,T25,Self-employment,การประกอบอาชีพอิสระ,C2,CONFIDENTIAL
+th/mail_T26_C1_a45495.eml,th,ไทย,T26,Attachment receipt,ยืนยันการได้รับไฟล์แนบ,C1,INTERNAL
+vi/mail_T01_C0_8cee79.eml,vi,Tiếng Việt,T01,Registration status,Tình trạng đăng ký,C0,PUBLIC
+vi/mail_T02_C2_fbc124.eml,vi,Tiếng Việt,T02,Employer certificate,Giấy xác nhận của chủ lao động,C2,CONFIDENTIAL
+vi/mail_T03_C2_355bb8.eml,vi,Tiếng Việt,T03,Benefit payment,Thanh toán trợ cấp,C2,CONFIDENTIAL
+vi/mail_T04_C2_68fe64.eml,vi,Tiếng Việt,T04,Benefit calculation,Tính trợ cấp,C2,CONFIDENTIAL
+vi/mail_T05_C2_abab96.eml,vi,Tiếng Việt,T05,Job-search activities,Hoạt động tìm việc,C2,CONFIDENTIAL
+vi/mail_T06_C2_7778b7.eml,vi,Tiếng Việt,T06,Counselling appointment,Lịch hẹn tư vấn,C2,CONFIDENTIAL
+vi/mail_T07_C2_e2aa48.eml,vi,Tiếng Việt,T07,Appeal against suspension,Khiếu nại quyết định đình chỉ,C2,CONFIDENTIAL
+vi/mail_T08_C3_83fae5.eml,vi,Tiếng Việt,T08,Medical certificate,Giấy chứng nhận y tế,C3,SECRET
+vi/mail_T09_C2_01437a.eml,vi,Tiếng Việt,T09,Change of address,Thay đổi địa chỉ,C2,CONFIDENTIAL
+vi/mail_T10_C3_48b8d8.eml,vi,Tiếng Việt,T10,Bank details,Thông tin ngân hàng,C3,SECRET
+vi/mail_T11_C2_e49d58.eml,vi,Tiếng Việt,T11,Interim earnings,Thu nhập tạm thời,C2,CONFIDENTIAL
+vi/mail_T12_C1_d433db.eml,vi,Tiếng Việt,T12,Short-time work,Làm việc thời gian ngắn,C1,INTERNAL
+vi/mail_T13_C2_905f35.eml,vi,Tiếng Việt,T13,Missing documents,Tài liệu còn thiếu,C2,CONFIDENTIAL
+vi/mail_T14_C1_b898e0.eml,vi,Tiếng Việt,T14,Portal access,Truy cập cổng thông tin,C1,INTERNAL
+vi/mail_T15_C2_e9aa6c.eml,vi,Tiếng Việt,T15,Absence abroad,Vắng mặt ở nước ngoài,C2,CONFIDENTIAL
+vi/mail_T16_C0_58b1a5.eml,vi,Tiếng Việt,T16,Training course,Khóa đào tạo,C0,PUBLIC
+vi/mail_T17_C2_990d2c.eml,vi,Tiếng Việt,T17,Job interview,Phỏng vấn việc làm,C2,CONFIDENTIAL
+vi/mail_T18_C2_040b46.eml,vi,Tiếng Việt,T18,Insolvency compensation,Trợ cấp mất khả năng thanh toán,C2,CONFIDENTIAL
+vi/mail_T19_C2_d3e569.eml,vi,Tiếng Việt,T19,Tax certificate,Chứng nhận thuế,C2,CONFIDENTIAL
+vi/mail_T20_C2_50c67c.eml,vi,Tiếng Việt,T20,Duplicate payment,Thanh toán trùng lặp,C2,CONFIDENTIAL
+vi/mail_T21_C2_43ce53.eml,vi,Tiếng Việt,T21,New employment,Công việc mới,C2,CONFIDENTIAL
+vi/mail_T22_C2_97213d.eml,vi,Tiếng Việt,T22,Childcare arrangements,Sắp xếp chăm sóc trẻ,C2,CONFIDENTIAL
+vi/mail_T23_C2_fda274.eml,vi,Tiếng Việt,T23,Deadline extension,Gia hạn thời hạn,C2,CONFIDENTIAL
+vi/mail_T24_C2_037759.eml,vi,Tiếng Việt,T24,Job application rejection,Đơn xin việc bị từ chối,C2,CONFIDENTIAL
+vi/mail_T25_C2_71e756.eml,vi,Tiếng Việt,T25,Self-employment,Hoạt động tự doanh,C2,CONFIDENTIAL
+vi/mail_T26_C1_e6634a.eml,vi,Tiếng Việt,T26,Attachment receipt,Xác nhận đã nhận tệp đính kèm,C1,INTERNAL
+id/mail_T01_C0_ab1974.eml,id,Bahasa Indonesia,T01,Registration status,Status pendaftaran,C0,PUBLIC
+id/mail_T02_C2_5cbc9a.eml,id,Bahasa Indonesia,T02,Employer certificate,Surat keterangan pemberi kerja,C2,CONFIDENTIAL
+id/mail_T03_C2_627bec.eml,id,Bahasa Indonesia,T03,Benefit payment,Pembayaran tunjangan,C2,CONFIDENTIAL
+id/mail_T04_C2_e066d6.eml,id,Bahasa Indonesia,T04,Benefit calculation,Perhitungan tunjangan,C2,CONFIDENTIAL
+id/mail_T05_C2_ec3973.eml,id,Bahasa Indonesia,T05,Job-search activities,Kegiatan pencarian kerja,C2,CONFIDENTIAL
+id/mail_T06_C2_21b41a.eml,id,Bahasa Indonesia,T06,Counselling appointment,Janji konsultasi,C2,CONFIDENTIAL
+id/mail_T07_C2_a946a7.eml,id,Bahasa Indonesia,T07,Appeal against suspension,Banding atas penangguhan,C2,CONFIDENTIAL
+id/mail_T08_C3_a810c2.eml,id,Bahasa Indonesia,T08,Medical certificate,Surat keterangan medis,C3,SECRET
+id/mail_T09_C2_2d4821.eml,id,Bahasa Indonesia,T09,Change of address,Perubahan alamat,C2,CONFIDENTIAL
+id/mail_T10_C3_93617e.eml,id,Bahasa Indonesia,T10,Bank details,Informasi rekening bank,C3,SECRET
+id/mail_T11_C2_85a2a8.eml,id,Bahasa Indonesia,T11,Interim earnings,Penghasilan sementara,C2,CONFIDENTIAL
+id/mail_T12_C1_ba3ac7.eml,id,Bahasa Indonesia,T12,Short-time work,Jam kerja yang dikurangi,C1,INTERNAL
+id/mail_T13_C2_c77268.eml,id,Bahasa Indonesia,T13,Missing documents,Dokumen yang kurang,C2,CONFIDENTIAL
+id/mail_T14_C1_b806dd.eml,id,Bahasa Indonesia,T14,Portal access,Akses portal,C1,INTERNAL
+id/mail_T15_C2_d7841d.eml,id,Bahasa Indonesia,T15,Absence abroad,Ketidakhadiran di luar negeri,C2,CONFIDENTIAL
+id/mail_T16_C0_f526e5.eml,id,Bahasa Indonesia,T16,Training course,Kursus pelatihan,C0,PUBLIC
+id/mail_T17_C2_f0193d.eml,id,Bahasa Indonesia,T17,Job interview,Wawancara kerja,C2,CONFIDENTIAL
+id/mail_T18_C2_2bfa48.eml,id,Bahasa Indonesia,T18,Insolvency compensation,Kompensasi kepailitan,C2,CONFIDENTIAL
+id/mail_T19_C2_e5d7c5.eml,id,Bahasa Indonesia,T19,Tax certificate,Surat keterangan pajak,C2,CONFIDENTIAL
+id/mail_T20_C2_0d3330.eml,id,Bahasa Indonesia,T20,Duplicate payment,Pembayaran ganda,C2,CONFIDENTIAL
+id/mail_T21_C2_7f7348.eml,id,Bahasa Indonesia,T21,New employment,Pekerjaan baru,C2,CONFIDENTIAL
+id/mail_T22_C2_0de0d9.eml,id,Bahasa Indonesia,T22,Childcare arrangements,Pengasuhan anak,C2,CONFIDENTIAL
+id/mail_T23_C2_6009c3.eml,id,Bahasa Indonesia,T23,Deadline extension,Perpanjangan tenggat,C2,CONFIDENTIAL
+id/mail_T24_C2_a77396.eml,id,Bahasa Indonesia,T24,Job application rejection,Lamaran kerja ditolak,C2,CONFIDENTIAL
+id/mail_T25_C2_9ebc4f.eml,id,Bahasa Indonesia,T25,Self-employment,Pekerjaan mandiri,C2,CONFIDENTIAL
+id/mail_T26_C1_06a649.eml,id,Bahasa Indonesia,T26,Attachment receipt,Konfirmasi lampiran diterima,C1,INTERNAL
+ja/mail_T01_C0_b7b90d.eml,ja,日本語,T01,Registration status,登録状況,C0,PUBLIC
+ja/mail_T02_C2_f9c44a.eml,ja,日本語,T02,Employer certificate,雇用主証明書,C2,CONFIDENTIAL
+ja/mail_T03_C2_096994.eml,ja,日本語,T03,Benefit payment,給付金の支払い,C2,CONFIDENTIAL
+ja/mail_T04_C2_3aa3c8.eml,ja,日本語,T04,Benefit calculation,給付金の計算,C2,CONFIDENTIAL
+ja/mail_T05_C2_32e9fd.eml,ja,日本語,T05,Job-search activities,求職活動,C2,CONFIDENTIAL
+ja/mail_T06_C2_31b8e4.eml,ja,日本語,T06,Counselling appointment,相談予約,C2,CONFIDENTIAL
+ja/mail_T07_C2_9f8af6.eml,ja,日本語,T07,Appeal against suspension,支給停止への異議申立て,C2,CONFIDENTIAL
+ja/mail_T08_C3_ea4691.eml,ja,日本語,T08,Medical certificate,診断書,C3,SECRET
+ja/mail_T09_C2_62e0b4.eml,ja,日本語,T09,Change of address,住所変更,C2,CONFIDENTIAL
+ja/mail_T10_C3_5abee5.eml,ja,日本語,T10,Bank details,銀行口座情報,C3,SECRET
+ja/mail_T11_C2_54d5ab.eml,ja,日本語,T11,Interim earnings,中間収入,C2,CONFIDENTIAL
+ja/mail_T12_C1_d957ba.eml,ja,日本語,T12,Short-time work,短時間勤務,C1,INTERNAL
+ja/mail_T13_C2_55d62c.eml,ja,日本語,T13,Missing documents,不足書類,C2,CONFIDENTIAL
+ja/mail_T14_C1_4021fa.eml,ja,日本語,T14,Portal access,ポータルへのアクセス,C1,INTERNAL
+ja/mail_T15_C2_09d1ee.eml,ja,日本語,T15,Absence abroad,国外への不在,C2,CONFIDENTIAL
+ja/mail_T16_C0_d838be.eml,ja,日本語,T16,Training course,研修コース,C0,PUBLIC
+ja/mail_T17_C2_87291d.eml,ja,日本語,T17,Job interview,採用面接,C2,CONFIDENTIAL
+ja/mail_T18_C2_b6435d.eml,ja,日本語,T18,Insolvency compensation,倒産補償,C2,CONFIDENTIAL
+ja/mail_T19_C2_176071.eml,ja,日本語,T19,Tax certificate,税務証明書,C2,CONFIDENTIAL
+ja/mail_T20_C2_fe0a27.eml,ja,日本語,T20,Duplicate payment,二重振込,C2,CONFIDENTIAL
+ja/mail_T21_C2_528f98.eml,ja,日本語,T21,New employment,新しい仕事,C2,CONFIDENTIAL
+ja/mail_T22_C2_24e99e.eml,ja,日本語,T22,Childcare arrangements,保育の手配,C2,CONFIDENTIAL
+ja/mail_T23_C2_4c83a3.eml,ja,日本語,T23,Deadline extension,期限延長,C2,CONFIDENTIAL
+ja/mail_T24_C2_9d6910.eml,ja,日本語,T24,Job application rejection,求人への応募却下,C2,CONFIDENTIAL
+ja/mail_T25_C2_a5dd5d.eml,ja,日本語,T25,Self-employment,自営業,C2,CONFIDENTIAL
+ja/mail_T26_C1_36a580.eml,ja,日本語,T26,Attachment receipt,添付ファイル受領確認,C1,INTERNAL
+zh/mail_T01_C0_c13178.eml,zh,中文（简体）,T01,Registration status,登记状态,C0,PUBLIC
+zh/mail_T02_C2_a85e14.eml,zh,中文（简体）,T02,Employer certificate,雇主证明,C2,CONFIDENTIAL
+zh/mail_T03_C2_bcba55.eml,zh,中文（简体）,T03,Benefit payment,补助金付款,C2,CONFIDENTIAL
+zh/mail_T04_C2_f801da.eml,zh,中文（简体）,T04,Benefit calculation,补助金计算,C2,CONFIDENTIAL
+zh/mail_T05_C2_0ffe46.eml,zh,中文（简体）,T05,Job-search activities,求职活动,C2,CONFIDENTIAL
+zh/mail_T06_C2_22a177.eml,zh,中文（简体）,T06,Counselling appointment,咨询预约,C2,CONFIDENTIAL
+zh/mail_T07_C2_30d782.eml,zh,中文（简体）,T07,Appeal against suspension,对停发决定提出申诉,C2,CONFIDENTIAL
+zh/mail_T08_C3_d6b252.eml,zh,中文（简体）,T08,Medical certificate,医疗证明,C3,SECRET
+zh/mail_T09_C2_4bedd3.eml,zh,中文（简体）,T09,Change of address,更改地址,C2,CONFIDENTIAL
+zh/mail_T10_C3_5e205a.eml,zh,中文（简体）,T10,Bank details,银行账户信息,C3,SECRET
+zh/mail_T11_C2_f1f566.eml,zh,中文（简体）,T11,Interim earnings,临时收入,C2,CONFIDENTIAL
+zh/mail_T12_C1_d0f565.eml,zh,中文（简体）,T12,Short-time work,短时工作,C1,INTERNAL
+zh/mail_T13_C2_14b468.eml,zh,中文（简体）,T13,Missing documents,缺少的文件,C2,CONFIDENTIAL
+zh/mail_T14_C1_1dd6c0.eml,zh,中文（简体）,T14,Portal access,门户网站访问,C1,INTERNAL
+zh/mail_T15_C2_ef4a5f.eml,zh,中文（简体）,T15,Absence abroad,境外缺席,C2,CONFIDENTIAL
+zh/mail_T16_C0_96e6e8.eml,zh,中文（简体）,T16,Training course,培训课程,C0,PUBLIC
+zh/mail_T17_C2_3d1736.eml,zh,中文（简体）,T17,Job interview,工作面试,C2,CONFIDENTIAL
+zh/mail_T18_C2_ae2c97.eml,zh,中文（简体）,T18,Insolvency compensation,破产补偿,C2,CONFIDENTIAL
+zh/mail_T19_C2_ef8a88.eml,zh,中文（简体）,T19,Tax certificate,税务证明,C2,CONFIDENTIAL
+zh/mail_T20_C2_74a0d1.eml,zh,中文（简体）,T20,Duplicate payment,重复付款,C2,CONFIDENTIAL
+zh/mail_T21_C2_03c90d.eml,zh,中文（简体）,T21,New employment,新工作,C2,CONFIDENTIAL
+zh/mail_T22_C2_b42284.eml,zh,中文（简体）,T22,Childcare arrangements,儿童照护安排,C2,CONFIDENTIAL
+zh/mail_T23_C2_b80377.eml,zh,中文（简体）,T23,Deadline extension,延长期限,C2,CONFIDENTIAL
+zh/mail_T24_C2_ca164f.eml,zh,中文（简体）,T24,Job application rejection,求职申请被拒,C2,CONFIDENTIAL
+zh/mail_T25_C2_b0e129.eml,zh,中文（简体）,T25,Self-employment,自雇活动,C2,CONFIDENTIAL
+zh/mail_T26_C1_e017b8.eml,zh,中文（简体）,T26,Attachment receipt,确认收到附件,C1,INTERNAL
+ko/mail_T01_C0_b3a185.eml,ko,한국어,T01,Registration status,등록 상태,C0,PUBLIC
+ko/mail_T02_C2_af1a3b.eml,ko,한국어,T02,Employer certificate,고용주 확인서,C2,CONFIDENTIAL
+ko/mail_T03_C2_6a4611.eml,ko,한국어,T03,Benefit payment,수당 지급,C2,CONFIDENTIAL
+ko/mail_T04_C2_c83805.eml,ko,한국어,T04,Benefit calculation,수당 계산,C2,CONFIDENTIAL
+ko/mail_T05_C2_f4a946.eml,ko,한국어,T05,Job-search activities,구직 활동,C2,CONFIDENTIAL
+ko/mail_T06_C2_7771df.eml,ko,한국어,T06,Counselling appointment,상담 예약,C2,CONFIDENTIAL
+ko/mail_T07_C2_d3131c.eml,ko,한국어,T07,Appeal against suspension,지급 정지에 대한 이의 신청,C2,CONFIDENTIAL
+ko/mail_T08_C3_b4536b.eml,ko,한국어,T08,Medical certificate,진단서,C3,SECRET
+ko/mail_T09_C2_cea8c1.eml,ko,한국어,T09,Change of address,주소 변경,C2,CONFIDENTIAL
+ko/mail_T10_C3_2ccdee.eml,ko,한국어,T10,Bank details,은행 정보,C3,SECRET
+ko/mail_T11_C2_0211ad.eml,ko,한국어,T11,Interim earnings,중간 소득,C2,CONFIDENTIAL
+ko/mail_T12_C1_dced32.eml,ko,한국어,T12,Short-time work,단축 근무,C1,INTERNAL
+ko/mail_T13_C2_ce6ad2.eml,ko,한국어,T13,Missing documents,누락된 서류,C2,CONFIDENTIAL
+ko/mail_T14_C1_f5d5a5.eml,ko,한국어,T14,Portal access,포털 접속,C1,INTERNAL
+ko/mail_T15_C2_41e2c7.eml,ko,한국어,T15,Absence abroad,해외 부재,C2,CONFIDENTIAL
+ko/mail_T16_C0_42fd2b.eml,ko,한국어,T16,Training course,교육 과정,C0,PUBLIC
+ko/mail_T17_C2_bbca92.eml,ko,한국어,T17,Job interview,취업 면접,C2,CONFIDENTIAL
+ko/mail_T18_C2_271d11.eml,ko,한국어,T18,Insolvency compensation,지급불능 보상,C2,CONFIDENTIAL
+ko/mail_T19_C2_d1fef7.eml,ko,한국어,T19,Tax certificate,세금 증명서,C2,CONFIDENTIAL
+ko/mail_T20_C2_5a9a50.eml,ko,한국어,T20,Duplicate payment,중복 지급,C2,CONFIDENTIAL
+ko/mail_T21_C2_761ebe.eml,ko,한국어,T21,New employment,새 직장,C2,CONFIDENTIAL
+ko/mail_T22_C2_a54024.eml,ko,한국어,T22,Childcare arrangements,보육 계획,C2,CONFIDENTIAL
+ko/mail_T23_C2_a0b7da.eml,ko,한국어,T23,Deadline extension,기한 연장,C2,CONFIDENTIAL
+ko/mail_T24_C2_9876a6.eml,ko,한국어,T24,Job application rejection,입사 지원 거절,C2,CONFIDENTIAL
+ko/mail_T25_C2_3cb644.eml,ko,한국어,T25,Self-employment,자영업,C2,CONFIDENTIAL
+ko/mail_T26_C1_62a0e8.eml,ko,한국어,T26,Attachment receipt,첨부 파일 수신 확인,C1,INTERNAL

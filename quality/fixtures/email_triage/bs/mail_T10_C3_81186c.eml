@@ -1,0 +1,15 @@
+From: triage@bs.example
+To: inbox@bs.example
+Date: Wed, 11 Jun 2025 09:00:00 +0000
+Message-ID: <bs-triage-010@fixtures.example>
+Subject: Bankovni podaci
+X-Fixture-Language: bs
+X-Triage-Topic-Code: T10
+X-Triage-Classification-Code: C3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Po=C5=A1tovani, ova poruka o temi =E2=80=9EBankovni podaci=E2=80=9D sadr=C5=
+=BEi veoma osjetljive podatke. Ograni=C4=8Dite pristup samo ovla=C5=A1tenom t=
+imu.

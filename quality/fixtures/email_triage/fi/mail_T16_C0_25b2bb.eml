@@ -1,0 +1,14 @@
+From: triage@fi.example
+To: inbox@fi.example
+Date: Tue, 17 Jun 2025 09:00:00 +0000
+Message-ID: <fi-triage-016@fixtures.example>
+Subject: Koulutuskurssi
+X-Fixture-Language: fi
+X-Triage-Topic-Code: T16
+X-Triage-Classification-Code: C0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hei, pyyd=C3=A4n yleist=C3=A4 tietoa aiheesta =C2=ABKoulutuskurssi=C2=BB. Voi=
+tteko ohjata minut julkiseen ohjeistukseen?

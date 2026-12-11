@@ -1,0 +1,15 @@
+From: triage@ro.example
+To: inbox@ro.example
+Date: Wed, 04 Jun 2025 09:00:00 +0000
+Message-ID: <ro-triage-003@fixtures.example>
+Subject: Plata =?utf-8?q?indemniza=C8=9Biei?=
+X-Fixture-Language: ro
+X-Triage-Topic-Code: T03
+X-Triage-Classification-Code: C2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+QnVuxIMgeml1YSwgw65udHJlYmFyZWEgbWVhIHByaXZlyJl0ZSBkb3NhcnVsIHBlcnNvbmFsIMiZ
+aSDigJ5QbGF0YSBpbmRlbW5pemHIm2llaeKAnS4gVsSDIHJvZyBzxIMgbyB0cmF0YcibaSBjb25m
+aWRlbsibaWFsIMiZaSBzxIMtbWkgY29tdW5pY2HIm2kgZG9jdW1lbnRlbGUgbmVjZXNhcmUuCg==

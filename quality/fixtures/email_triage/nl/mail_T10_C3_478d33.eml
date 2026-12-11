@@ -1,0 +1,14 @@
+From: triage@nl.example
+To: inbox@nl.example
+Date: Wed, 11 Jun 2025 09:00:00 +0000
+Message-ID: <nl-triage-010@fixtures.example>
+Subject: Bankgegevens
+X-Fixture-Language: nl
+X-Triage-Topic-Code: T10
+X-Triage-Classification-Code: C3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo, dit bericht over =C2=ABBankgegevens=C2=BB bevat zeer gevoelige informa=
+tie. Beperk de toegang tot het bevoegde dossierteam.
