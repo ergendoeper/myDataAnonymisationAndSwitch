@@ -166,6 +166,22 @@ By default, PDFs are written to `quality/fixtures/generated_pdfs/<language>/`.
 Use `--output-dir PATH` to choose another location. A Unicode font (DejaVu Sans,
 FreeSans, or Arial) must be installed so accented characters render correctly.
 
+### Difficult Text-Extraction Cases
+
+Generate synthetic extraction fixtures with:
+
+```bash
+python -m quality.fixtures.generate_extraction_cases
+```
+
+By default, the generated files are written to
+`quality/fixtures/generated_extraction_cases/`. The cases include clean and
+degraded image-only scans, three synthetic handwriting readability levels,
+PDFs mixing selectable text with images and complex layouts, and a multi-sheet
+Excel workbook with merged cells, wrapped text, a hidden column, filters, and
+formulas. The image-only PDFs intentionally have no selectable text layer.
+All names and identifiers in these fixtures are fictional.
+
 ## Adding New Fixtures
 
 1. **Add data to `dictionaries.py`** if new PII pools are needed
