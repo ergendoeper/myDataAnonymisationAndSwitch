@@ -1,0 +1,15 @@
+From: triage@fi.example
+To: inbox@fi.example
+Date: Wed, 11 Jun 2025 09:00:00 +0000
+Message-ID: <fi-triage-010@fixtures.example>
+Subject: Pankkitiedot
+X-Fixture-Language: fi
+X-Triage-Topic-Code: T10
+X-Triage-Classification-Code: C3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hei, t=C3=A4m=C3=A4 aihetta =C2=ABPankkitiedot=C2=BB koskeva viesti sis=C3=A4=
+lt=C3=A4=C3=A4 eritt=C3=A4in arkaluonteisia tietoja. Rajatkaa k=C3=A4ytt=C3=
+=B6oikeus valtuutetuille k=C3=A4sittelij=C3=B6ille.

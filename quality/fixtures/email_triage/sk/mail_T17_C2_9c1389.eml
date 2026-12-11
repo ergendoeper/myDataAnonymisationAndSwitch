@@ -1,0 +1,15 @@
+From: triage@sk.example
+To: inbox@sk.example
+Date: Wed, 18 Jun 2025 09:00:00 +0000
+Message-ID: <sk-triage-017@fixtures.example>
+Subject: =?utf-8?q?Pracovn=C3=BD?= pohovor
+X-Fixture-Language: sk
+X-Triage-Topic-Code: T17
+X-Triage-Classification-Code: C2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+RG9icsO9IGRlxYgsIG1vamEgb3TDoXprYSBzYSB0w71rYSBtw7RqaG8gb3NvYm7DqWhvIHNwaXN1
+IGEgdMOpbXkg4oCeUHJhY292bsO9IHBvaG92b3LigJwuIFphb2JjaMOhZHphanRlIHMgxYhvdSBk
+w7R2ZXJuZSBhIG96bsOhbXRlIG1pIHBvdHJlYm7DqSBkb2t1bWVudHkuCg==

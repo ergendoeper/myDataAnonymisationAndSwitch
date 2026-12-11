@@ -1,0 +1,15 @@
+From: triage@ro.example
+To: inbox@ro.example
+Date: Tue, 10 Jun 2025 09:00:00 +0000
+Message-ID: <ro-triage-009@fixtures.example>
+Subject: Schimbarea adresei
+X-Fixture-Language: ro
+X-Triage-Topic-Code: T09
+X-Triage-Classification-Code: C2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+QnVuxIMgeml1YSwgw65udHJlYmFyZWEgbWVhIHByaXZlyJl0ZSBkb3NhcnVsIHBlcnNvbmFsIMiZ
+aSDigJ5TY2hpbWJhcmVhIGFkcmVzZWnigJ0uIFbEgyByb2cgc8SDIG8gdHJhdGHIm2kgY29uZmlk
+ZW7Im2lhbCDImWkgc8SDLW1pIGNvbXVuaWNhyJtpIGRvY3VtZW50ZWxlIG5lY2VzYXJlLgo=

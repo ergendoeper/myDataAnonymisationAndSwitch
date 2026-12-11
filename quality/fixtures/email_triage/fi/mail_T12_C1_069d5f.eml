@@ -1,0 +1,15 @@
+From: triage@fi.example
+To: inbox@fi.example
+Date: Fri, 13 Jun 2025 09:00:00 +0000
+Message-ID: <fi-triage-012@fixtures.example>
+Subject: Lyhennetty =?utf-8?q?ty=C3=B6aika?=
+X-Fixture-Language: fi
+X-Triage-Topic-Code: T12
+X-Triage-Classification-Code: C1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hei, minulla on hallinnollinen kysymys aiheesta =C2=ABLyhennetty ty=C3=B6aika=
+=C2=BB. V=C3=A4litt=C3=A4k=C3=A4=C3=A4 viesti oikealle tiimille; se ei sis=C3=
+=A4ll=C3=A4 henkil=C3=B6tietoja asiakasasiasta.

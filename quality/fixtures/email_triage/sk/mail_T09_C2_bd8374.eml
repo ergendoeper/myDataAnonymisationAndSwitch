@@ -1,0 +1,15 @@
+From: triage@sk.example
+To: inbox@sk.example
+Date: Tue, 10 Jun 2025 09:00:00 +0000
+Message-ID: <sk-triage-009@fixtures.example>
+Subject: Zmena adresy
+X-Fixture-Language: sk
+X-Triage-Topic-Code: T09
+X-Triage-Classification-Code: C2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+RG9icsO9IGRlxYgsIG1vamEgb3TDoXprYSBzYSB0w71rYSBtw7RqaG8gb3NvYm7DqWhvIHNwaXN1
+IGEgdMOpbXkg4oCeWm1lbmEgYWRyZXN54oCcLiBaYW9iY2jDoWR6YWp0ZSBzIMWIb3UgZMO0dmVy
+bmUgYSBvem7DoW10ZSBtaSBwb3RyZWJuw6kgZG9rdW1lbnR5Lgo=

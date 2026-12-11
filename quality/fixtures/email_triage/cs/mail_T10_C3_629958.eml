@@ -1,0 +1,15 @@
+From: triage@cs.example
+To: inbox@cs.example
+Date: Wed, 11 Jun 2025 09:00:00 +0000
+Message-ID: <cs-triage-010@fixtures.example>
+Subject: =?utf-8?q?Bankovn=C3=AD_=C3=BAdaje?=
+X-Fixture-Language: cs
+X-Triage-Topic-Code: T10
+X-Triage-Classification-Code: C3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+RG9icsO9IGRlbiwgdGF0byB6cHLDoXZhIGsgdMOpbWF0dSDigJ5CYW5rb3Zuw60gw7pkYWpl4oCc
+IG9ic2FodWplIHZlbG1pIGNpdGxpdsOpIGluZm9ybWFjZS4gT21lenRlIHDFmcOtc3R1cCBwb3V6
+ZSBuYSBvcHLDoXZuxJtuw6kgcHJhY292bsOta3kuCg==

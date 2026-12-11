@@ -1,0 +1,15 @@
+From: triage@ro.example
+To: inbox@ro.example
+Date: Mon, 02 Jun 2025 09:00:00 +0000
+Message-ID: <ro-triage-001@fixtures.example>
+Subject: Starea =?utf-8?q?=C3=AEnregistr=C4=83rii?=
+X-Fixture-Language: ro
+X-Triage-Topic-Code: T01
+X-Triage-Classification-Code: C0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+QnVuxIMgeml1YSwgZG9yZXNjIGluZm9ybWHIm2lpIGdlbmVyYWxlIGRlc3ByZSDigJ5TdGFyZWEg
+w65ucmVnaXN0csSDcmlp4oCdLiBNxIMgcHV0ZcibaSDDrm5kcnVtYSBjxIN0cmUgaW5mb3JtYcib
+aWlsZSBwdWJsaWNlPwo=
